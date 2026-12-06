@@ -1,0 +1,11 @@
+id: dea:information-system-component-insurance-distribution-broker-portal-component
+type: ApplicationComponent
+name: Insurance Distribution & Broker Portal Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F3
+component_domain: iscc:domain:partner-integration
+facets:
+  component_kind: apc
+readme: ./README.md

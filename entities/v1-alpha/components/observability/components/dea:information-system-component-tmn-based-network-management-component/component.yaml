@@ -1,0 +1,11 @@
+id: dea:information-system-component-tmn-based-network-management-component
+type: ApplicationComponent
+name: TMN-Based Network Management Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:observability
+facets:
+  component_kind: apc
+readme: ./README.md

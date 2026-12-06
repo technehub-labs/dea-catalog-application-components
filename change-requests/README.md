@@ -38,3 +38,4 @@ Snapshot: `~/.hermes/profiles/coder/kanban/dea-metamodel-is-snapshot-2026-10-18.
 ## CR-IS-CAT-02C-P5
 
 - **CR-IS-CAT-02C-P5 -- P5 atomic component population** (459 F3 atomic components decomposed from the 141 P4 F2 composite components via the canonical verb-cluster taxonomy of the 594 CR-IS-CAT-01C-P4 function names; all 594 functions allocated; total catalog 735 records). See [CR-IS-CAT-02C-P5](./CR-IS-CAT-02C-P5-atomic-component-population.md).
+| [CR-IS-CAT-02C-P6](CR-IS-CAT-02C-P6-vendor-neutral-archetypes.md) | Vendor-Neutral Archetype Tranche (149 components) | **Landed (this PR)** | Six-gate cadence; tiers ASH 17 / CNCF 29 / ERP 23 / telco 33 (3GPP-ETSI-O-RAN-ITU-IEEE, no TMF) / sector 47; FHIR tier follows in-tranche. 884 records total, conformance reports idempotent. |

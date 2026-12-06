@@ -1,0 +1,11 @@
+id: dea:information-system-component-streaming-messaging-platform
+type: ApplicationComponent
+name: Streaming & Messaging Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:data-and-analytics
+facets:
+  component_kind: data
+readme: ./README.md

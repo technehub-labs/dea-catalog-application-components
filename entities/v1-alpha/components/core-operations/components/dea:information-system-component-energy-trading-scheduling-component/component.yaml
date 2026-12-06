@@ -1,0 +1,11 @@
+id: dea:information-system-component-energy-trading-scheduling-component
+type: ApplicationComponent
+name: Energy Trading & Scheduling Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F3
+component_domain: iscc:domain:core-operations
+facets:
+  component_kind: apc
+readme: ./README.md

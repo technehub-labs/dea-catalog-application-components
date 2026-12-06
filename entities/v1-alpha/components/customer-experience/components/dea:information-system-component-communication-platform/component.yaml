@@ -1,0 +1,11 @@
+id: dea:information-system-component-communication-platform
+type: ApplicationComponent
+name: Communication Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:customer-experience
+facets:
+  component_kind: apc
+readme: ./README.md

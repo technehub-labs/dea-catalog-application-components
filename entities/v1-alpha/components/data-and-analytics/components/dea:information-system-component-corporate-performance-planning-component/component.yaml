@@ -1,0 +1,11 @@
+id: dea:information-system-component-corporate-performance-planning-component
+type: ApplicationComponent
+name: Corporate Performance & Planning Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F3
+component_domain: iscc:domain:data-and-analytics
+facets:
+  component_kind: apc
+readme: ./README.md
