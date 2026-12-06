@@ -2,15 +2,15 @@ version: 1
 effective: '2026-10-18'
 cr: CR-IS-CAT-02D
 catalog: dea-catalog-information-system-components
-total_records: 884
+total_records: 1043
 conformance_summary:
-  structural_pass: 884
+  structural_pass: 1043
   structural_fail: 0
-  semantic_pass: 884
+  semantic_pass: 1043
   semantic_fail: 0
   cross_catalogue_pass: 16
-  cross_catalogue_fail: 868
-  governance_pass: 857
+  cross_catalogue_fail: 1027
+  governance_pass: 1016
   governance_fail: 27
 records:
 - id: dea:information-system-component-access-and-mobility-management-function-amf-component
@@ -3972,6 +3972,1278 @@ records:
   name: Fault Supervision Component (telecom management)
   f_level: F2
   component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-account-component
+  name: Account Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-activitydefinition-component
+  name: ActivityDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-actordefinition-component
+  name: ActorDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-administrableproductdefinition-component
+  name: AdministrableProductDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-adverseevent-component
+  name: AdverseEvent Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-allergyintolerance-component
+  name: AllergyIntolerance Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-appointment-component
+  name: Appointment Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-appointmentresponse-component
+  name: AppointmentResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-artifactassessment-component
+  name: ArtifactAssessment Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-auditevent-component
+  name: AuditEvent Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-basic-component
+  name: Basic Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-binary-component
+  name: Binary Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-biologicallyderivedproduct-component
+  name: BiologicallyDerivedProduct Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-biologicallyderivedproductdispense-component
+  name: BiologicallyDerivedProductDispense Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-bodystructure-component
+  name: BodyStructure Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-bundle-component
+  name: Bundle Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-canonicalresource-component
+  name: CanonicalResource Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-capabilitystatement-component
+  name: CapabilityStatement Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-careplan-component
+  name: CarePlan Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-careteam-component
+  name: CareTeam Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-chargeitem-component
+  name: ChargeItem Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-chargeitemdefinition-component
+  name: ChargeItemDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-citation-component
+  name: Citation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-claim-component
+  name: Claim Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-claimresponse-component
+  name: ClaimResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-clinicalimpression-component
+  name: ClinicalImpression Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-clinicalusedefinition-component
+  name: ClinicalUseDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-codesystem-component
+  name: CodeSystem Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-communication-component
+  name: Communication Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-communicationrequest-component
+  name: CommunicationRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-compartmentdefinition-component
+  name: CompartmentDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-composition-component
+  name: Composition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-conceptmap-component
+  name: ConceptMap Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-condition-component
+  name: Condition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-conditiondefinition-component
+  name: ConditionDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-consent-component
+  name: Consent Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-contract-component
+  name: Contract Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-coverage-component
+  name: Coverage Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-coverageeligibilityrequest-component
+  name: CoverageEligibilityRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-coverageeligibilityresponse-component
+  name: CoverageEligibilityResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-detectedissue-component
+  name: DetectedIssue Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-device-component
+  name: Device Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-deviceassociation-component
+  name: DeviceAssociation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-devicedefinition-component
+  name: DeviceDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-devicedispense-component
+  name: DeviceDispense Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-devicemetric-component
+  name: DeviceMetric Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-devicerequest-component
+  name: DeviceRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-deviceusage-component
+  name: DeviceUsage Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-diagnosticreport-component
+  name: DiagnosticReport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-documentreference-component
+  name: DocumentReference Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-encounter-component
+  name: Encounter Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-encounterhistory-component
+  name: EncounterHistory Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-endpoint-component
+  name: Endpoint Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-enrollmentrequest-component
+  name: EnrollmentRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-enrollmentresponse-component
+  name: EnrollmentResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-episodeofcare-component
+  name: EpisodeOfCare Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-eventdefinition-component
+  name: EventDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-evidence-component
+  name: Evidence Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-evidencereport-component
+  name: EvidenceReport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-evidencevariable-component
+  name: EvidenceVariable Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-examplescenario-component
+  name: ExampleScenario Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-explanationofbenefit-component
+  name: ExplanationOfBenefit Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-familymemberhistory-component
+  name: FamilyMemberHistory Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-flag-component
+  name: Flag Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-formularyitem-component
+  name: FormularyItem Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-genomicstudy-component
+  name: GenomicStudy Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-goal-component
+  name: Goal Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-graphdefinition-component
+  name: GraphDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-group-component
+  name: Group Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-guidanceresponse-component
+  name: GuidanceResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-healthcareservice-component
+  name: HealthcareService Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-imagingselection-component
+  name: ImagingSelection Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-imagingstudy-component
+  name: ImagingStudy Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-immunization-component
+  name: Immunization Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-immunizationevaluation-component
+  name: ImmunizationEvaluation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-immunizationrecommendation-component
+  name: ImmunizationRecommendation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-implementationguide-component
+  name: ImplementationGuide Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-ingredient-component
+  name: Ingredient Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-insuranceplan-component
+  name: InsurancePlan Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-inventoryitem-component
+  name: InventoryItem Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-inventoryreport-component
+  name: InventoryReport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-invoice-component
+  name: Invoice Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-library-component
+  name: Library Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-linkage-component
+  name: Linkage Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-list-component
+  name: List Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-location-component
+  name: Location Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-manufactureditemdefinition-component
+  name: ManufacturedItemDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-measure-component
+  name: Measure Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-measurereport-component
+  name: MeasureReport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medication-component
+  name: Medication Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicationadministration-component
+  name: MedicationAdministration Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicationdispense-component
+  name: MedicationDispense Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicationknowledge-component
+  name: MedicationKnowledge Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicationrequest-component
+  name: MedicationRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicationstatement-component
+  name: MedicationStatement Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-medicinalproductdefinition-component
+  name: MedicinalProductDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-messagedefinition-component
+  name: MessageDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-messageheader-component
+  name: MessageHeader Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-molecularsequence-component
+  name: MolecularSequence Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-namingsystem-component
+  name: NamingSystem Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-nutritionintake-component
+  name: NutritionIntake Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-nutritionorder-component
+  name: NutritionOrder Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-nutritionproduct-component
+  name: NutritionProduct Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-observation-component
+  name: Observation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-observationdefinition-component
+  name: ObservationDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-operationdefinition-component
+  name: OperationDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-operationoutcome-component
+  name: OperationOutcome Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-organization-component
+  name: Organization Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-organizationaffiliation-component
+  name: OrganizationAffiliation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-packagedproductdefinition-component
+  name: PackagedProductDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-parameters-component
+  name: Parameters Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-patient-component
+  name: Patient Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-paymentnotice-component
+  name: PaymentNotice Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-paymentreconciliation-component
+  name: PaymentReconciliation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-permission-component
+  name: Permission Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-person-component
+  name: Person Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-plandefinition-component
+  name: PlanDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-practitioner-component
+  name: Practitioner Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-practitionerrole-component
+  name: PractitionerRole Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-procedure-component
+  name: Procedure Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-provenance-component
+  name: Provenance Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-questionnaire-component
+  name: Questionnaire Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-questionnaireresponse-component
+  name: QuestionnaireResponse Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-regulatedauthorization-component
+  name: RegulatedAuthorization Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-relatedperson-component
+  name: RelatedPerson Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-requestorchestration-component
+  name: RequestOrchestration Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-requirements-component
+  name: Requirements Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-researchstudy-component
+  name: ResearchStudy Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-researchsubject-component
+  name: ResearchSubject Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-riskassessment-component
+  name: RiskAssessment Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-schedule-component
+  name: Schedule Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-searchparameter-component
+  name: SearchParameter Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-servicerequest-component
+  name: ServiceRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-slot-component
+  name: Slot Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-specimen-component
+  name: Specimen Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-specimendefinition-component
+  name: SpecimenDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-structuredefinition-component
+  name: StructureDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-structuremap-component
+  name: StructureMap Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-subscription-component
+  name: Subscription Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-subscriptionstatus-component
+  name: SubscriptionStatus Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-subscriptiontopic-component
+  name: SubscriptionTopic Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substance-component
+  name: Substance Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substancedefinition-component
+  name: SubstanceDefinition Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substancenucleicacid-component
+  name: SubstanceNucleicAcid Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substancepolymer-component
+  name: SubstancePolymer Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substanceprotein-component
+  name: SubstanceProtein Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substancereferenceinformation-component
+  name: SubstanceReferenceInformation Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-substancesourcematerial-component
+  name: SubstanceSourceMaterial Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-supplydelivery-component
+  name: SupplyDelivery Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-supplyrequest-component
+  name: SupplyRequest Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-task-component
+  name: Task Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-terminologycapabilities-component
+  name: TerminologyCapabilities Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-testplan-component
+  name: TestPlan Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-testreport-component
+  name: TestReport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-testscript-component
+  name: TestScript Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-transport-component
+  name: Transport Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-valueset-component
+  name: ValueSet Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-verificationresult-component
+  name: VerificationResult Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fhir-visionprescription-component
+  name: VisionPrescription Healthcare Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
   cross_catalogue: partial
