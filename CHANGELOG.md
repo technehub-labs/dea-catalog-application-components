@@ -3,6 +3,12 @@
 ## [Unreleased]
 
 
+### CR-IS-CAT-02C-P6A: Healthcare Tier Completion (159 FHIR components)
+
+The P6 tranche's healthcare tier landed: 159 vendor-neutral archetypes grounded 1:1 in the HL7 FHIR R5 published resource set (162 minus the abstract type-hierarchy roots), each citing the normative spec page and the EHR-cloud FHIR implementation surface. Catalogue: 1,043 records, 1,043/1,044 README-covered, 10/10 domains, reports idempotent.
+
+
+
 ### CR-IS-CAT-02C-P6: Vendor-Neutral Archetype Tranche (149 components)
 
 Six-gate uniform admission cadence: archetype-not-product (G-12), uniform citation shape, >=3 implementations from >=2 corpora, industries + sub-classification denoted, full v2-schema hold, directory safety. Tiers: awesome-selfhosted families (17), CNCF Landscape platform families (29), cross-ERP backbone families (23; Odoo 18/ERPNext v15/Dolibarr), telco network functions (33; 3GPP/ETSI/O-RAN/ITU-T/IEEE — TMF excluded per owner directive), curated sector forms (47). Healthcare FHIR tier lands in the same tranche when the 50 MB normative download completes. Catalogue: 884 records, 884/884 README-covered, 10/10 domains, reports idempotent.

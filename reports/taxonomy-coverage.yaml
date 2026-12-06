@@ -23,7 +23,7 @@ by_domain:
   iscc:domain:core-operations:
     code: ISCC-04
     name: Core Operations
-    component_count: 466
+    component_count: 625
     status: covered
   iscc:domain:data-and-analytics:
     code: ISCC-05
