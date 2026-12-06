@@ -8,47 +8,47 @@ by_domain:
   iscc:domain:customer-experience:
     code: ISCC-01
     name: Customer Experience
-    component_count: 93
+    component_count: 108
     status: covered
   iscc:domain:employee-experience:
     code: ISCC-02
     name: Employee Experience
-    component_count: 51
+    component_count: 66
     status: covered
   iscc:domain:partner-integration:
     code: ISCC-03
     name: Partner Integration
-    component_count: 22
+    component_count: 25
     status: covered
   iscc:domain:core-operations:
     code: ISCC-04
     name: Core Operations
-    component_count: 389
+    component_count: 466
     status: covered
   iscc:domain:data-and-analytics:
     code: ISCC-05
     name: Data and Analytics
-    component_count: 31
+    component_count: 44
     status: covered
   iscc:domain:integration:
     code: ISCC-06
     name: Integration
-    component_count: 45
+    component_count: 53
     status: covered
   iscc:domain:security:
     code: ISCC-07
     name: Security
-    component_count: 34
+    component_count: 37
     status: covered
   iscc:domain:observability:
     code: ISCC-08
     name: Observability
-    component_count: 4
+    component_count: 9
     status: covered
   iscc:domain:development-platform:
     code: ISCC-09
     name: Development Platform
-    component_count: 62
+    component_count: 72
     status: covered
   iscc:domain:ai-native:
     code: ISCC-10

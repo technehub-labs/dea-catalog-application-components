@@ -1,400 +1,491 @@
-# Domain-level index :  development-platform
-# CR-IS-CAT-02C (2026-10-18). The domain-level index for the
-# Development Platform domain.
-
 version: 1
 effective: 2026-10-18
 cr: CR-IS-CAT-02C
-
 domain:
   id: iscc:domain:development-platform
   code: ISCC-09
   name: Development Platform
-
 components:
-  - id: dea:information-system-component-development-platform
-    name: Development Platform
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-development-platform/
-  - id: dea:information-system-component-ci-cd-pipeline
-    name: CI/CD Pipeline
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-ci-cd-pipeline/
-  - id: dea:information-system-component-artifact-repository
-    name: Artifact Repository
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-artifact-repository/
-  - id: dea:information-system-component-build-service
-    name: Build Service
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-build-service/
-  - id: dea:information-system-component-cloud-infrastructure-platform
-    name: Cloud Infrastructure Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services
-    name: Compute, Storage & Networking Services (Cloud Infrastructure Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component
-    name: Auto Scaling Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component
-    name: Identity Authorization Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component
-    name: Lifecycle Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component
-    name: Monitoring Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component/
-  - id: dea:information-system-component-container-orchestration-platform
-    name: Container Orchestration Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads
-    name: Cluster Control Plane & Workloads (Container Orchestration Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component
-    name: Controller Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component
-    name: Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component
-    name: Scheduler Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component
-    name: State Store Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform
-    name: Continuous Integration / Continuous Delivery (CI/CD) Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows
-    name: CI/CD Workflows (Continuous Integration / Continuous Delivery (CI/CD) Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component
-    name: Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform
-    name: Infrastructure as Code (IaC) Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code
-    name: Infrastructure as Code (Infrastructure as Code (IaC) Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component
-    name: Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component/
-  - id: dea:information-system-component-issue-tracking-platform
-    name: Issue Tracking Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning
-    name: Issue Tracking & Planning (Issue Tracking Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component
-    name: Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-execution
-    name: Execution Atomic Component (Auto Scaling Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-execution/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (Auto Scaling Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-provisioning-lifecycle/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-validation-gating
-    name: Validation & Gating Atomic Component (Auto Scaling Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-validation-gating/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Identity Authorization Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-routing-delivery/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-validation-gating
-    name: Validation & Gating Atomic Component (Identity Authorization Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-validation-gating/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Lifecycle Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-routing-delivery/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Lifecycle Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-storage-persistence/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-analysis-evaluation
-    name: Analysis & Evaluation Atomic Component (Monitoring Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-analysis-evaluation/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-resolution-response
-    name: Resolution & Response Atomic Component (Monitoring Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-resolution-response/
-  - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Monitoring Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-storage-persistence/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-administration
-    name: Administration Atomic Component (Controller Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-administration/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-reporting-publication
-    name: Reporting & Publication Atomic Component (Controller Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-reporting-publication/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-resolution-response
-    name: Resolution & Response Atomic Component (Controller Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-resolution-response/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-administration
-    name: Administration Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-administration/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-execution
-    name: Execution Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-execution/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-storage-persistence/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-validation-gating
-    name: Validation & Gating Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-validation-gating/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-administration
-    name: Administration Atomic Component (Scheduler Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-administration/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (Scheduler Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-provisioning-lifecycle/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Scheduler Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-storage-persistence/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-execution
-    name: Execution Atomic Component (State Store Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-execution/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-routing-delivery
-    name: Routing & Delivery Atomic Component (State Store Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-routing-delivery/
-  - id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-validation-gating
-    name: Validation & Gating Atomic Component (State Store Component (Cluster Control Plane & Workloads, Container Orchestration Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-validation-gating/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-creation-authoring
-    name: Creation & Authoring Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-creation-authoring/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-execution
-    name: Execution Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-execution/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-intake-capture
-    name: Intake & Capture Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-intake-capture/
-  - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-validation-gating
-    name: Validation & Gating Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-validation-gating/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-administration
-    name: Administration Atomic Component (Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-administration/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-detection-observation
-    name: Detection & Observation Atomic Component (Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-detection-observation/
-  - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-posting-application
-    name: Posting & Application Atomic Component (Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-posting-application/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-analysis-evaluation
-    name: Analysis & Evaluation Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-analysis-evaluation/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-calculation-settlement
-    name: Calculation & Settlement Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-calculation-settlement/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-creation-authoring
-    name: Creation & Authoring Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-creation-authoring/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-execution
-    name: Execution Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-execution/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-reporting-publication
-    name: Reporting & Publication Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-reporting-publication/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-storage-persistence/
-  - id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-validation-gating
-    name: Validation & Gating Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-validation-gating/
-
+- id: dea:information-system-component-development-platform
+  name: Development Platform
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-development-platform/
+- id: dea:information-system-component-ci-cd-pipeline
+  name: CI/CD Pipeline
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-ci-cd-pipeline/
+- id: dea:information-system-component-artifact-repository
+  name: Artifact Repository
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-artifact-repository/
+- id: dea:information-system-component-build-service
+  name: Build Service
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-build-service/
+- id: dea:information-system-component-cloud-infrastructure-platform
+  name: Cloud Infrastructure Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services
+  name: Compute, Storage & Networking Services (Cloud Infrastructure Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component
+  name: Auto Scaling Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component
+  name: Identity Authorization Component (Compute, Storage & Networking Services, Cloud Infrastructure
+    Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component
+  name: Lifecycle Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component
+  name: Monitoring Component (Compute, Storage & Networking Services, Cloud Infrastructure Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component/
+- id: dea:information-system-component-container-orchestration-platform
+  name: Container Orchestration Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads
+  name: Cluster Control Plane & Workloads (Container Orchestration Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component
+  name: Controller Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component
+  name: Node Agent Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component
+  name: Scheduler Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component
+  name: State Store Component (Cluster Control Plane & Workloads, Container Orchestration Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform
+  name: Continuous Integration / Continuous Delivery (CI/CD) Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows
+  name: CI/CD Workflows (Continuous Integration / Continuous Delivery (CI/CD) Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component
+  name: Matrix Component (CI/CD Workflows, Continuous Integration / Continuous Delivery (CI/CD) Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform
+  name: Infrastructure as Code (IaC) Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code
+  name: Infrastructure as Code (Infrastructure as Code (IaC) Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component
+  name: Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component/
+- id: dea:information-system-component-issue-tracking-platform
+  name: Issue Tracking Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning
+  name: Issue Tracking & Planning (Issue Tracking Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component
+  name: Field Scheme Component (Issue Tracking & Planning, Issue Tracking Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-execution
+  name: Execution Atomic Component (Auto Scaling Component (Compute, Storage & Networking Services, Cloud
+    Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-execution/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (Auto Scaling Component (Compute, Storage & Networking
+    Services, Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-provisioning-lifecycle/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-validation-gating
+  name: Validation & Gating Atomic Component (Auto Scaling Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-auto-scaling-component-validation-gating/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Identity Authorization Component (Compute, Storage & Networking
+    Services, Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-routing-delivery/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-validation-gating
+  name: Validation & Gating Atomic Component (Identity Authorization Component (Compute, Storage & Networking
+    Services, Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-identity-authorization-component-validation-gating/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Lifecycle Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-routing-delivery/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Lifecycle Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-lifecycle-component-storage-persistence/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-analysis-evaluation
+  name: Analysis & Evaluation Atomic Component (Monitoring Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-analysis-evaluation/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-resolution-response
+  name: Resolution & Response Atomic Component (Monitoring Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-resolution-response/
+- id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Monitoring Component (Compute, Storage & Networking Services,
+    Cloud Infrastructure Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-storage-persistence/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-administration
+  name: Administration Atomic Component (Controller Component (Cluster Control Plane & Workloads, Container
+    Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-administration/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-reporting-publication
+  name: Reporting & Publication Atomic Component (Controller Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-reporting-publication/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-resolution-response
+  name: Resolution & Response Atomic Component (Controller Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-controller-component-resolution-response/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-administration
+  name: Administration Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container
+    Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-administration/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-execution
+  name: Execution Atomic Component (Node Agent Component (Cluster Control Plane & Workloads, Container
+    Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-execution/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Node Agent Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-storage-persistence/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-validation-gating
+  name: Validation & Gating Atomic Component (Node Agent Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-node-agent-component-validation-gating/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-administration
+  name: Administration Atomic Component (Scheduler Component (Cluster Control Plane & Workloads, Container
+    Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-administration/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (Scheduler Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-provisioning-lifecycle/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Scheduler Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-scheduler-component-storage-persistence/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-execution
+  name: Execution Atomic Component (State Store Component (Cluster Control Plane & Workloads, Container
+    Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-execution/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-routing-delivery
+  name: Routing & Delivery Atomic Component (State Store Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-routing-delivery/
+- id: dea:information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-validation-gating
+  name: Validation & Gating Atomic Component (State Store Component (Cluster Control Plane & Workloads,
+    Container Orchestration Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-container-orchestration-platform-cluster-control-plane-workloads-state-store-component-validation-gating/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-creation-authoring
+  name: Creation & Authoring Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration
+    / Continuous Delivery (CI/CD) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-creation-authoring/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-execution
+  name: Execution Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration / Continuous
+    Delivery (CI/CD) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-execution/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-intake-capture
+  name: Intake & Capture Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration /
+    Continuous Delivery (CI/CD) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-intake-capture/
+- id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-validation-gating
+  name: Validation & Gating Atomic Component (Matrix Component (CI/CD Workflows, Continuous Integration
+    / Continuous Delivery (CI/CD) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-validation-gating/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-administration
+  name: Administration Atomic Component (Plan Component (Infrastructure as Code, Infrastructure as Code
+    (IaC) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-administration/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-detection-observation
+  name: Detection & Observation Atomic Component (Plan Component (Infrastructure as Code, Infrastructure
+    as Code (IaC) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-detection-observation/
+- id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-posting-application
+  name: Posting & Application Atomic Component (Plan Component (Infrastructure as Code, Infrastructure
+    as Code (IaC) Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-posting-application/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-analysis-evaluation
+  name: Analysis & Evaluation Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue
+    Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-analysis-evaluation/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-calculation-settlement
+  name: Calculation & Settlement Atomic Component (Field Scheme Component (Issue Tracking & Planning,
+    Issue Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-calculation-settlement/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-creation-authoring
+  name: Creation & Authoring Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue
+    Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-creation-authoring/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-execution
+  name: Execution Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue Tracking
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-execution/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-reporting-publication
+  name: Reporting & Publication Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue
+    Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-reporting-publication/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue
+    Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-storage-persistence/
+- id: dea:information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-validation-gating
+  name: Validation & Gating Atomic Component (Field Scheme Component (Issue Tracking & Planning, Issue
+    Tracking Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-issue-tracking-platform-issue-tracking-planning-field-scheme-component-validation-gating/
+- id: dea:information-system-component-api-gateway-platform
+  name: API Gateway Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-api-gateway-platform/
+- id: dea:information-system-component-developer-platform-api-management-component
+  name: Developer Platform & API Management Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-developer-platform-api-management-component/
+- id: dea:information-system-component-network-resource-provisioning-component-telecom-management
+  name: Network Resource Provisioning Component (telecom management)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-network-resource-provisioning-component-telecom-management/
+- id: dea:information-system-component-nfv-orchestrator-nfvo-component
+  name: NFV Orchestrator (NFVO) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-nfv-orchestrator-nfvo-component/
+- id: dea:information-system-component-robotic-process-automation-component
+  name: Robotic Process Automation Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-robotic-process-automation-component/
+- id: dea:information-system-component-security-platform
+  name: Security Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-security-platform/
+- id: dea:information-system-component-service-mesh-platform
+  name: Service Mesh Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-service-mesh-platform/
+- id: dea:information-system-component-video-surveillance-platform
+  name: Video Surveillance Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-video-surveillance-platform/
+- id: dea:information-system-component-virtualised-infrastructure-manager-vim-component
+  name: Virtualised Infrastructure Manager (VIM) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-virtualised-infrastructure-manager-vim-component/
+- id: dea:information-system-component-vnf-manager-vnfm-component
+  name: VNF Manager (VNFM) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-vnf-manager-vnfm-component/
 change_history:
-  - version: "1.0"
-    date: 2026-10-18
-    cr: CR-IS-CAT-02C-P3
-    note: "Initial P3 domain-level index. 1 F2 + 3 F4 per domain."
-  - version: "1.1"
-    date: 2026-11-10
-    cr: CR-IS-CAT-02C-P4
-    note: "P4 vendor-neutral component population. 21 records added. Total domain records: 25."
-  - version: "1.2"
-    date: 2026-11-12
-    cr: CR-IS-CAT-02C-P5
-    note: "P5 atomic-component population. 37 F3 records added. Total domain records: 62."
+- version: '1.0'
+  date: 2026-10-18
+  cr: CR-IS-CAT-02C-P3
+  note: Initial P3 domain-level index. 1 F2 + 3 F4 per domain.
+- version: '1.1'
+  date: 2026-11-10
+  cr: CR-IS-CAT-02C-P4
+  note: 'P4 vendor-neutral component population. 21 records added. Total domain records: 25.'
+- version: '1.2'
+  date: 2026-11-12
+  cr: CR-IS-CAT-02C-P5
+  note: 'P5 atomic-component population. 37 F3 records added. Total domain records: 62.'

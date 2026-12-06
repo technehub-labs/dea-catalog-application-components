@@ -1,0 +1,11 @@
+id: dea:information-system-component-carrier-ethernet-switching-bridging-component
+type: IntegrationComponent
+name: Carrier Ethernet Switching & Bridging Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:integration
+facets:
+  component_kind: igc
+readme: ./README.md

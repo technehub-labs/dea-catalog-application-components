@@ -1,160 +1,183 @@
-# Domain-level index :  partner-integration
-# CR-IS-CAT-02C (2026-10-18). The domain-level index for the
-# Partner Integration domain.
-
 version: 1
 effective: 2026-10-18
 cr: CR-IS-CAT-02C
-
 domain:
   id: iscc:domain:partner-integration
   code: ISCC-03
   name: Partner Integration
-
 components:
-  - id: dea:information-system-component-partner-portal-platform
-    name: Partner Portal Platform
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-partner-portal-platform/
-  - id: dea:information-system-component-partner-portal-onboarding
-    name: Partner Portal Onboarding
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-partner-portal-onboarding/
-  - id: dea:information-system-component-partner-portal-data-exchange
-    name: Partner Portal Data Exchange
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-partner-portal-data-exchange/
-  - id: dea:information-system-component-partner-portal-settlement
-    name: Partner Portal Settlement
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-partner-portal-settlement/
-  - id: dea:information-system-component-financial-messaging-network
-    name: Financial Messaging Network
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity
-    name: Messaging & Connectivity (Financial Messaging Network)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component
-    name: Standards Component (Messaging & Connectivity, Financial Messaging Network)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component/
-  - id: dea:information-system-component-supply-chain-visibility-platform
-    name: Supply Chain Visibility Platform
-    f_level: F0
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network
-    name: Visibility Network (Supply Chain Visibility Platform)
-    f_level: F1
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component
-    name: Milestone Component (Visibility Network, Supply Chain Visibility Platform)
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-administration
-    name: Administration Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-administration/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-creation-authoring
-    name: Creation & Authoring Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-creation-authoring/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-detection-observation
-    name: Detection & Observation Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-detection-observation/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-execution
-    name: Execution Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-execution/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-intake-capture
-    name: Intake & Capture Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-intake-capture/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-resolution-response
-    name: Resolution & Response Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-resolution-response/
-  - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-routing-delivery/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-administration
-    name: Administration Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-administration/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-analysis-evaluation
-    name: Analysis & Evaluation Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-analysis-evaluation/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-intake-capture
-    name: Intake & Capture Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-intake-capture/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-integration-transformation
-    name: Integration & Transformation Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-integration-transformation/
-  - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-reporting-publication
-    name: Reporting & Publication Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-reporting-publication/
-
+- id: dea:information-system-component-partner-portal-platform
+  name: Partner Portal Platform
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-partner-portal-platform/
+- id: dea:information-system-component-partner-portal-onboarding
+  name: Partner Portal Onboarding
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-partner-portal-onboarding/
+- id: dea:information-system-component-partner-portal-data-exchange
+  name: Partner Portal Data Exchange
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-partner-portal-data-exchange/
+- id: dea:information-system-component-partner-portal-settlement
+  name: Partner Portal Settlement
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-partner-portal-settlement/
+- id: dea:information-system-component-financial-messaging-network
+  name: Financial Messaging Network
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity
+  name: Messaging & Connectivity (Financial Messaging Network)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component
+  name: Standards Component (Messaging & Connectivity, Financial Messaging Network)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component/
+- id: dea:information-system-component-supply-chain-visibility-platform
+  name: Supply Chain Visibility Platform
+  f_level: F0
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network
+  name: Visibility Network (Supply Chain Visibility Platform)
+  f_level: F1
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component
+  name: Milestone Component (Visibility Network, Supply Chain Visibility Platform)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-administration
+  name: Administration Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging
+    Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-administration/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-creation-authoring
+  name: Creation & Authoring Atomic Component (Standards Component (Messaging & Connectivity, Financial
+    Messaging Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-creation-authoring/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-detection-observation
+  name: Detection & Observation Atomic Component (Standards Component (Messaging & Connectivity, Financial
+    Messaging Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-detection-observation/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-execution
+  name: Execution Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging
+    Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-execution/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-intake-capture
+  name: Intake & Capture Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging
+    Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-intake-capture/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-resolution-response
+  name: Resolution & Response Atomic Component (Standards Component (Messaging & Connectivity, Financial
+    Messaging Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-resolution-response/
+- id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Standards Component (Messaging & Connectivity, Financial
+    Messaging Network))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-financial-messaging-network-messaging-connectivity-standards-component-routing-delivery/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-administration
+  name: Administration Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-administration/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-analysis-evaluation
+  name: Analysis & Evaluation Atomic Component (Milestone Component (Visibility Network, Supply Chain
+    Visibility Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-analysis-evaluation/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-intake-capture
+  name: Intake & Capture Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-intake-capture/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-integration-transformation
+  name: Integration & Transformation Atomic Component (Milestone Component (Visibility Network, Supply
+    Chain Visibility Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-integration-transformation/
+- id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-reporting-publication
+  name: Reporting & Publication Atomic Component (Milestone Component (Visibility Network, Supply Chain
+    Visibility Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-reporting-publication/
+- id: dea:information-system-component-claims-clearinghouse-component
+  name: Claims Clearinghouse Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-claims-clearinghouse-component/
+- id: dea:information-system-component-insurance-distribution-broker-portal-component
+  name: Insurance Distribution & Broker Portal Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-insurance-distribution-broker-portal-component/
+- id: dea:information-system-component-supply-chain-visibility-component
+  name: Supply Chain Visibility Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-supply-chain-visibility-component/
 change_history:
-  - version: "1.0"
-    date: 2026-10-18
-    cr: CR-IS-CAT-02C-P2
-    note: "Initial P2 domain-level index. 3 components (1 F2 + 2-3 F4) per domain."
-  - version: "1.1"
-    date: 2026-11-10
-    cr: CR-IS-CAT-02C-P4
-    note: "P4 vendor-neutral component population. 6 records added. Total domain records: 10."
-  - version: "1.2"
-    date: 2026-11-12
-    cr: CR-IS-CAT-02C-P5
-    note: "P5 atomic-component population. 12 F3 records added. Total domain records: 22."
+- version: '1.0'
+  date: 2026-10-18
+  cr: CR-IS-CAT-02C-P2
+  note: Initial P2 domain-level index. 3 components (1 F2 + 2-3 F4) per domain.
+- version: '1.1'
+  date: 2026-11-10
+  cr: CR-IS-CAT-02C-P4
+  note: 'P4 vendor-neutral component population. 6 records added. Total domain records: 10.'
+- version: '1.2'
+  date: 2026-11-12
+  cr: CR-IS-CAT-02C-P5
+  note: 'P5 atomic-component population. 12 F3 records added. Total domain records: 22.'

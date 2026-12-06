@@ -1,214 +1,299 @@
-# Domain-level index :  data-and-analytics
-# CR-IS-CAT-02C (2026-10-18). The domain-level index for the
-# Data and Analytics domain.
-
 version: 1
 effective: 2026-10-18
 cr: CR-IS-CAT-02C
-
 domain:
   id: iscc:domain:data-and-analytics
   code: ISCC-05
   name: Data and Analytics
-
 components:
-  - id: dea:information-system-component-data-warehouse-platform
-    name: Data Warehouse Platform
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-warehouse-platform/
-  - id: dea:information-system-component-data-warehouse-loader
-    name: Data Warehouse Loader
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-data-warehouse-loader/
-  - id: dea:information-system-component-data-warehouse-query
-    name: Data Warehouse Query
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-data-warehouse-query/
-  - id: dea:information-system-component-data-warehouse-catalog
-    name: Data Warehouse Catalog
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-data-warehouse-catalog/
-  - id: dea:information-system-component-cloud-data-warehouse
-    name: Cloud Data Warehouse
-    f_level: F0
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse
-    name: Cloud Data Warehouse (Cloud Data Warehouse)
-    f_level: F1
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component
-    name: Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse)
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component/
-  - id: dea:information-system-component-data-lakehouse-platform
-    name: Data Lakehouse Platform
-    f_level: F0
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform
-    name: Lakehouse Platform (Data Lakehouse Platform)
-    f_level: F1
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component
-    name: Cluster Component (Lakehouse Platform, Data Lakehouse Platform)
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component/
-  - id: dea:information-system-component-workflow-orchestration-platform
-    name: Workflow Orchestration Platform
-    f_level: F0
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration
-    name: Workflow Orchestration (Workflow Orchestration Platform)
-    f_level: F1
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component
-    name: Executor Component (Workflow Orchestration, Workflow Orchestration Platform)
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-administration
-    name: Administration Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-administration/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-analysis-evaluation
-    name: Analysis & Evaluation Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-analysis-evaluation/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-execution
-    name: Execution Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-execution/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-intake-capture
-    name: Intake & Capture Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-intake-capture/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-reporting-publication
-    name: Reporting & Publication Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-reporting-publication/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-storage-persistence/
-  - id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-validation-gating
-    name: Validation & Gating Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-validation-gating/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-administration
-    name: Administration Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-administration/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-calculation-settlement
-    name: Calculation & Settlement Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-calculation-settlement/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-execution
-    name: Execution Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-execution/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-intake-capture
-    name: Intake & Capture Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-intake-capture/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-integration-transformation
-    name: Integration & Transformation Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-integration-transformation/
-  - id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-provisioning-lifecycle/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-administration
-    name: Administration Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-administration/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-execution
-    name: Execution Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-execution/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-intake-capture
-    name: Intake & Capture Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-intake-capture/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-resolution-response
-    name: Resolution & Response Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-resolution-response/
-  - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
-    f_level: F3
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-routing-delivery/
-
+- id: dea:information-system-component-data-warehouse-platform
+  name: Data Warehouse Platform
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-warehouse-platform/
+- id: dea:information-system-component-data-warehouse-loader
+  name: Data Warehouse Loader
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-data-warehouse-loader/
+- id: dea:information-system-component-data-warehouse-query
+  name: Data Warehouse Query
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-data-warehouse-query/
+- id: dea:information-system-component-data-warehouse-catalog
+  name: Data Warehouse Catalog
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-data-warehouse-catalog/
+- id: dea:information-system-component-cloud-data-warehouse
+  name: Cloud Data Warehouse
+  f_level: F0
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse
+  name: Cloud Data Warehouse (Cloud Data Warehouse)
+  f_level: F1
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component
+  name: Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component/
+- id: dea:information-system-component-data-lakehouse-platform
+  name: Data Lakehouse Platform
+  f_level: F0
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform
+  name: Lakehouse Platform (Data Lakehouse Platform)
+  f_level: F1
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component
+  name: Cluster Component (Lakehouse Platform, Data Lakehouse Platform)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component/
+- id: dea:information-system-component-workflow-orchestration-platform
+  name: Workflow Orchestration Platform
+  f_level: F0
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration
+  name: Workflow Orchestration (Workflow Orchestration Platform)
+  f_level: F1
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component
+  name: Executor Component (Workflow Orchestration, Workflow Orchestration Platform)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-administration
+  name: Administration Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data
+    Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-administration/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-analysis-evaluation
+  name: Analysis & Evaluation Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud
+    Data Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-analysis-evaluation/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-execution
+  name: Execution Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-execution/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-intake-capture
+  name: Intake & Capture Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud Data
+    Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-intake-capture/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-reporting-publication
+  name: Reporting & Publication Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud
+    Data Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-reporting-publication/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud
+    Data Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-storage-persistence/
+- id: dea:information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-validation-gating
+  name: Validation & Gating Atomic Component (Virtual Warehouse Component (Cloud Data Warehouse, Cloud
+    Data Warehouse))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-cloud-data-warehouse-cloud-data-warehouse-virtual-warehouse-component-validation-gating/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-administration
+  name: Administration Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-administration/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-calculation-settlement
+  name: Calculation & Settlement Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-calculation-settlement/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-execution
+  name: Execution Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-execution/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-intake-capture
+  name: Intake & Capture Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-intake-capture/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-integration-transformation
+  name: Integration & Transformation Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-integration-transformation/
+- id: dea:information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (Cluster Component (Lakehouse Platform, Data Lakehouse
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-data-lakehouse-platform-lakehouse-platform-cluster-component-provisioning-lifecycle/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-administration
+  name: Administration Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-administration/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-execution
+  name: Execution Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-execution/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-intake-capture
+  name: Intake & Capture Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-intake-capture/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-resolution-response
+  name: Resolution & Response Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-resolution-response/
+- id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration
+    Platform))
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-routing-delivery/
+- id: dea:information-system-component-actuarial-reserving-component
+  name: Actuarial & Reserving Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-actuarial-reserving-component/
+- id: dea:information-system-component-analytics-platform
+  name: Analytics Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-analytics-platform/
+- id: dea:information-system-component-clinical-data-repository-component
+  name: Clinical Data Repository Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-clinical-data-repository-component/
+- id: dea:information-system-component-cloud-native-storage-platform
+  name: Cloud Native Storage Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-cloud-native-storage-platform/
+- id: dea:information-system-component-corporate-performance-planning-component
+  name: Corporate Performance & Planning Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-corporate-performance-planning-component/
+- id: dea:information-system-component-data-catalog-governance-component
+  name: Data Catalog & Governance Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-data-catalog-governance-component/
+- id: dea:information-system-component-database-platform
+  name: Database Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-database-platform/
+- id: dea:information-system-component-enterprise-search-component
+  name: Enterprise Search Component
+  f_level: F3
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-enterprise-search-component/
+- id: dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon
+  name: Near-Real-Time RAN Intelligent Controller (Near-RT RIC) Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon/
+- id: dea:information-system-component-network-data-analytics-function-nwdaf-component
+  name: Network Data Analytics Function (NWDAF) Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-network-data-analytics-function-nwdaf-component/
+- id: dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen
+  name: Non-Real-Time RAN Intelligent Controller (Non-RT RIC) Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen/
+- id: dea:information-system-component-polls-and-events-platform
+  name: Polls and Events Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-polls-and-events-platform/
+- id: dea:information-system-component-streaming-messaging-platform
+  name: Streaming & Messaging Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-streaming-messaging-platform/
 change_history:
-  - version: "1.0"
-    date: 2026-10-18
-    cr: CR-IS-CAT-02C
-    note: "Initial domain-level index for the P1 population."
-  - version: "1.1"
-    date: 2026-11-10
-    cr: CR-IS-CAT-02C-P4
-    note: "P4 vendor-neutral component population. 9 records added. Total domain records: 13."
-  - version: "1.2"
-    date: 2026-11-12
-    cr: CR-IS-CAT-02C-P5
-    note: "P5 atomic-component population. 18 F3 records added. Total domain records: 31."
+- version: '1.0'
+  date: 2026-10-18
+  cr: CR-IS-CAT-02C
+  note: Initial domain-level index for the P1 population.
+- version: '1.1'
+  date: 2026-11-10
+  cr: CR-IS-CAT-02C-P4
+  note: 'P4 vendor-neutral component population. 9 records added. Total domain records: 13.'
+- version: '1.2'
+  date: 2026-11-12
+  cr: CR-IS-CAT-02C-P5
+  note: 'P5 atomic-component population. 18 F3 records added. Total domain records: 31.'

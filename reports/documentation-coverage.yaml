@@ -1,12 +1,24 @@
 version: 1
 effective: '2026-10-18'
 cr: CR-IS-CAT-02D
-total_records: 735
-records_with_readme: 735
+total_records: 884
+records_with_readme: 884
 records_without_readme: 0
-records_with_change_history: 735
-records_with_parent_or_children: 735
+records_with_change_history: 884
+records_with_parent_or_children: 884
 records:
+- id: dea:information-system-component-access-and-mobility-management-function-amf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-actuarial-reserving-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-admissions-enrollment-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-agent-orchestrator
   has_readme: true
   has_change_history: true
@@ -15,11 +27,19 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-analytics-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-api-gateway
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-api-gateway-authenticator
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-api-gateway-platform
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -35,7 +55,35 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-authentication-server-function-ausf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-bank-reconciliation-cash-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-benefits-grants-administration-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-booking-and-scheduling-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-broadband-wireless-access-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-broadcast-playout-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-build-service
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-card-issuing-management-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -79,7 +127,31 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-carrier-ethernet-switching-bridging-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-case-social-services-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-charging-function-chf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-ci-cd-pipeline
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-citizen-registry-identity-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-claims-adjudication-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-claims-clearinghouse-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -112,6 +184,10 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-claims-management-system-claims-intake-adjudication-exposure-component-routing-delivery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-clinical-data-repository-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -216,6 +292,18 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-cloud-infrastructure-platform-compute-storage-networking-services-monitoring-component-storage-persistence
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-cloud-native-storage-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-collections-recovery-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-communication-platform
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -352,6 +440,14 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-continuous-integration-continuous-delivery-ci-cd-platform-ci-cd-workflows-matrix-component-validation-gating
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-contract-lifecycle-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-conversational-ai-virtual-assistant-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -547,7 +643,27 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-corporate-performance-planning-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-customer-facing-web-application-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-customer-metering-billing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-customer-onboarding-kyc-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-customer-relationship-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-customer-relationship-management-crm-platform
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -839,6 +955,10 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-data-catalog-governance-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-data-lakehouse-platform
   has_readme: true
   has_change_history: true
@@ -891,11 +1011,27 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-database-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-developer-platform-api-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-development-platform
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-distributed-tracer
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-document-management-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-document-records-management-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -976,6 +1112,10 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-e-commerce-platform-composable-commerce-api-projection-component-routing-delivery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-e-commerce-platform-p6
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -1143,6 +1283,14 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-electronic-signature-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-element-management-system-ems-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-email-delivery-platform
   has_readme: true
   has_change_history: true
@@ -1180,6 +1328,14 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-employee-portal-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-energy-trading-scheduling-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-enterprise-content-collaboration-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -1715,6 +1871,14 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-enterprise-search-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-ethernet-pon-access-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-event-streaming-platform
   has_readme: true
   has_change_history: true
@@ -1755,6 +1919,18 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-expense-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-fault-supervision-component-telecom-management
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-field-service-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-financial-messaging-network
   has_readme: true
   has_change_history: true
@@ -1792,6 +1968,42 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-financial-messaging-network-messaging-connectivity-standards-component-routing-delivery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-fleet-asset-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-foreign-exchange-dealing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-fraud-detection-aml-screening-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-g-fast-dsl-access-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-general-ledger-accounting-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-gnb-central-unit-gnb-cu-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-gnb-distributed-unit-gnb-du-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-helpdesk-service-ticketing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-home-subscriber-server-hss-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -1904,6 +2116,10 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-human-capital-management-hcm-system-human-capital-management-worker-component-execution
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-human-resources-administration-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2060,6 +2276,22 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-infrastructure-as-code-iac-platform-infrastructure-as-code-plan-component-posting-application
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-insurance-distribution-broker-portal-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-internet-of-things-iot-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-inventory-management-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-inventory-warehouse-management-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2247,7 +2479,39 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-learning-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-leave-absence-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-loan-origination-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-location-management-function-lmf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-log-aggregator
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-loyalty-offers-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-maintenance-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-manufacturing-execution-mrp-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-manufacturing-execution-system-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2292,6 +2556,22 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-manufacturing-execution-system-mes-manufacturing-execution-dispatch-component-routing-delivery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-media-asset-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-media-resource-function-mrf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-media-streaming-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-merchandise-planning-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2387,6 +2667,10 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-mobility-management-entity-mme-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-model-registry
   has_readme: true
   has_change_history: true
@@ -2395,11 +2679,67 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-network-data-analytics-function-nwdaf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-network-exposure-function-nef-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-network-repository-function-nrf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-network-resource-provisioning-component-telecom-management
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-network-slice-selection-function-nssf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-nfv-orchestrator-nfvo-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-ng-pon2-access-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-o-ran-distributed-unit-o-du-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-o-ran-radio-unit-o-ru-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-observability-platform
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-oidc-discovery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-optical-line-termination-olt-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-optical-network-unit-optical-network-termination-onu-ont-com
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-optical-transport-network-otn-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2412,6 +2752,14 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-order-management-system
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-outage-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-packet-voice-video-codec-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2428,6 +2776,14 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-partner-portal-settlement
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-password-managers-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-patient-scheduling-access-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2460,6 +2816,10 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-payment-processing-platform-checkout-wallet-authorization-component-intake-capture
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-payment-processing-platform-p6
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2527,6 +2887,30 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-pdn-gateway-p-gw-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-performance-assurance-component-telecom-management
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-permits-licensing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-point-of-sale-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-point-of-sale-merchandising-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-policy-administration-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-policy-administration-system
   has_readme: true
   has_change_history: true
@@ -2556,6 +2940,42 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-policy-administration-system-policy-origination-administration-rating-component-validation-gating
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-policy-and-charging-rules-function-pcrf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-policy-control-function-pcf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-polls-and-events-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-port-based-network-access-control-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-practice-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-procurement-purchasing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-project-task-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-proxy-call-session-control-function-p-cscf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-quality-management-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2611,6 +3031,82 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-recruitment-applicant-tracking-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-reservation-inventory-distribution-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-robotic-process-automation-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-sales-order-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-search-engines-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-security-edge-protection-proxy-sepp-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-security-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-service-communication-proxy-scp-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-service-mesh-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-serving-call-session-control-function-s-cscf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-serving-gateway-s-gw-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-session-management-function-smf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-simulation-digital-twin-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-smart-metering-head-end-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-sms-function-smsf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-streaming-messaging-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-student-information-system-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-subscription-billing-entitlement-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-supply-chain-visibility-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-supply-chain-visibility-platform
   has_readme: true
   has_change_history: true
@@ -2640,6 +3136,18 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-supply-chain-visibility-platform-visibility-network-milestone-component-reporting-publication
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-survey-feedback-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-task-management-to-do-lists-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-tax-statutory-reporting-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
@@ -2839,6 +3347,26 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-telecom-qos-assurance-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-telephony-application-server-tas-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-ticketing-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-tmn-based-network-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-transport-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-transportation-management-system-tms
   has_readme: true
   has_change_history: true
@@ -2879,6 +3407,46 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-treasury-liquidity-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-underwriting-workbench-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-unified-data-management-udm-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-unified-data-repository-udr-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-user-plane-function-upf-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-video-surveillance-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-virtualised-infrastructure-manager-vim-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-vnf-manager-vnfm-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-voip-media-gateway-control-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-warehouse-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-warehouse-management-system-wms
   has_readme: true
   has_change_history: true
@@ -2915,6 +3483,26 @@ records:
   has_readme: true
   has_change_history: true
   has_parent_or_children: true
+- id: dea:information-system-component-wealth-portfolio-management-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-web-servers-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-website-content-publishing-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-wi-fi-access-network-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-wikis-platform
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
 - id: dea:information-system-component-workflow-orchestration-platform
   has_readme: true
   has_change_history: true
@@ -2944,6 +3532,14 @@ records:
   has_change_history: true
   has_parent_or_children: true
 - id: dea:information-system-component-workflow-orchestration-platform-workflow-orchestration-executor-component-routing-delivery
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-workforce-scheduling-component
+  has_readme: true
+  has_change_history: true
+  has_parent_or_children: true
+- id: dea:information-system-component-xgs-pon-line-termination-component
   has_readme: true
   has_change_history: true
   has_parent_or_children: true

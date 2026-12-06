@@ -1,298 +1,363 @@
-# Domain-level index :  integration
-# CR-IS-CAT-02C (2026-10-18). The domain-level index for the
-# Integration domain.
-
 version: 1
 effective: 2026-10-18
 cr: CR-IS-CAT-02C
-
 domain:
   id: iscc:domain:integration
   code: ISCC-06
   name: Integration
-
 components:
-  - id: dea:information-system-component-api-gateway
-    name: API Gateway
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-api-gateway/
-  - id: dea:information-system-component-api-gateway-router
-    name: API Gateway Router
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-api-gateway-router/
-  - id: dea:information-system-component-api-gateway-rate-limiter
-    name: API Gateway Rate Limiter
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-api-gateway-rate-limiter/
-  - id: dea:information-system-component-api-gateway-authenticator
-    name: API Gateway Authenticator
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-api-gateway-authenticator/
-  - id: dea:information-system-component-communications-platform-cpaas
-    name: Communications Platform (CPaaS)
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications
-    name: Programmable Communications (Communications Platform (CPaaS))
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component
-    name: SMS Component (Programmable Communications, Communications Platform (CPaaS))
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component/
-  - id: dea:information-system-component-email-delivery-platform
-    name: Email Delivery Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery
-    name: Email Delivery (Email Delivery Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery-template-component
-    name: Template Component (Email Delivery, Email Delivery Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery-template-component/
-  - id: dea:information-system-component-event-streaming-platform
-    name: Event Streaming Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform
-    name: Event Streaming Platform (Event Streaming Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component
-    name: Partition Component (Event Streaming Platform, Event Streaming Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component/
-  - id: dea:information-system-component-iot-device-management-platform
-    name: IoT Device Management Platform
-    f_level: F0
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity
-    name: Device Connectivity (IoT Device Management Platform)
-    f_level: F1
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component
-    name: Device Twin Component (Device Connectivity, IoT Device Management Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component
-    name: Rules Engine Component (Device Connectivity, IoT Device Management Platform)
-    f_level: F2
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-administration
-    name: Administration Atomic Component (SMS Component (Programmable Communications, Communications Platform (CPaaS)))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-administration/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-creation-authoring
-    name: Creation & Authoring Atomic Component (SMS Component (Programmable Communications, Communications Platform (CPaaS)))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-creation-authoring/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-intake-capture
-    name: Intake & Capture Atomic Component (SMS Component (Programmable Communications, Communications Platform (CPaaS)))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-intake-capture/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (SMS Component (Programmable Communications, Communications Platform (CPaaS)))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-provisioning-lifecycle/
-  - id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-validation-gating
-    name: Validation & Gating Atomic Component (SMS Component (Programmable Communications, Communications Platform (CPaaS)))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-validation-gating/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-administration
-    name: Administration Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery-template-component-administration/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-detection-observation
-    name: Detection & Observation Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery-template-component-detection-observation/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-posting-application
-    name: Posting & Application Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery-template-component-posting-application/
-  - id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-email-delivery-platform-email-delivery-template-component-routing-delivery/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-administration
-    name: Administration Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-administration/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-creation-authoring
-    name: Creation & Authoring Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-creation-authoring/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-detection-observation
-    name: Detection & Observation Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-detection-observation/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-intake-capture
-    name: Intake & Capture Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-intake-capture/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-integration-transformation
-    name: Integration & Transformation Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-integration-transformation/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-posting-application
-    name: Posting & Application Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-posting-application/
-  - id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-validation-gating
-    name: Validation & Gating Atomic Component (Partition Component (Event Streaming Platform, Event Streaming Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-validation-gating/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-administration
-    name: Administration Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-administration/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-execution
-    name: Execution Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-execution/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-intake-capture
-    name: Intake & Capture Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-intake-capture/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-integration-transformation
-    name: Integration & Transformation Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-integration-transformation/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-provisioning-lifecycle/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-routing-delivery/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-administration
-    name: Administration Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-administration/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-intake-capture
-    name: Intake & Capture Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-intake-capture/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-integration-transformation
-    name: Integration & Transformation Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-integration-transformation/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-provisioning-lifecycle
-    name: Provisioning & Lifecycle Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-provisioning-lifecycle/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-routing-delivery
-    name: Routing & Delivery Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-routing-delivery/
-  - id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-storage-persistence
-    name: Storage & Persistence Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management Platform))
-    f_level: F3
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-storage-persistence/
-
+- id: dea:information-system-component-api-gateway
+  name: API Gateway
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-api-gateway/
+- id: dea:information-system-component-api-gateway-router
+  name: API Gateway Router
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-api-gateway-router/
+- id: dea:information-system-component-api-gateway-rate-limiter
+  name: API Gateway Rate Limiter
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-api-gateway-rate-limiter/
+- id: dea:information-system-component-api-gateway-authenticator
+  name: API Gateway Authenticator
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-api-gateway-authenticator/
+- id: dea:information-system-component-communications-platform-cpaas
+  name: Communications Platform (CPaaS)
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications
+  name: Programmable Communications (Communications Platform (CPaaS))
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component
+  name: SMS Component (Programmable Communications, Communications Platform (CPaaS))
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component/
+- id: dea:information-system-component-email-delivery-platform
+  name: Email Delivery Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform/
+- id: dea:information-system-component-email-delivery-platform-email-delivery
+  name: Email Delivery (Email Delivery Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery/
+- id: dea:information-system-component-email-delivery-platform-email-delivery-template-component
+  name: Template Component (Email Delivery, Email Delivery Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery-template-component/
+- id: dea:information-system-component-event-streaming-platform
+  name: Event Streaming Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform
+  name: Event Streaming Platform (Event Streaming Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component
+  name: Partition Component (Event Streaming Platform, Event Streaming Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component/
+- id: dea:information-system-component-iot-device-management-platform
+  name: IoT Device Management Platform
+  f_level: F0
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity
+  name: Device Connectivity (IoT Device Management Platform)
+  f_level: F1
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component
+  name: Device Twin Component (Device Connectivity, IoT Device Management Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component
+  name: Rules Engine Component (Device Connectivity, IoT Device Management Platform)
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-administration
+  name: Administration Atomic Component (SMS Component (Programmable Communications, Communications Platform
+    (CPaaS)))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-administration/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-creation-authoring
+  name: Creation & Authoring Atomic Component (SMS Component (Programmable Communications, Communications
+    Platform (CPaaS)))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-creation-authoring/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-intake-capture
+  name: Intake & Capture Atomic Component (SMS Component (Programmable Communications, Communications
+    Platform (CPaaS)))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-intake-capture/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (SMS Component (Programmable Communications, Communications
+    Platform (CPaaS)))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-provisioning-lifecycle/
+- id: dea:information-system-component-communications-platform-cpaas-programmable-communications-sms-component-validation-gating
+  name: Validation & Gating Atomic Component (SMS Component (Programmable Communications, Communications
+    Platform (CPaaS)))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-communications-platform-cpaas-programmable-communications-sms-component-validation-gating/
+- id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-administration
+  name: Administration Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery-template-component-administration/
+- id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-detection-observation
+  name: Detection & Observation Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery-template-component-detection-observation/
+- id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-posting-application
+  name: Posting & Application Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery-template-component-posting-application/
+- id: dea:information-system-component-email-delivery-platform-email-delivery-template-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Template Component (Email Delivery, Email Delivery Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-email-delivery-platform-email-delivery-template-component-routing-delivery/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-administration
+  name: Administration Atomic Component (Partition Component (Event Streaming Platform, Event Streaming
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-administration/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-creation-authoring
+  name: Creation & Authoring Atomic Component (Partition Component (Event Streaming Platform, Event Streaming
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-creation-authoring/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-detection-observation
+  name: Detection & Observation Atomic Component (Partition Component (Event Streaming Platform, Event
+    Streaming Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-detection-observation/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-intake-capture
+  name: Intake & Capture Atomic Component (Partition Component (Event Streaming Platform, Event Streaming
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-intake-capture/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-integration-transformation
+  name: Integration & Transformation Atomic Component (Partition Component (Event Streaming Platform,
+    Event Streaming Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-integration-transformation/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-posting-application
+  name: Posting & Application Atomic Component (Partition Component (Event Streaming Platform, Event Streaming
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-posting-application/
+- id: dea:information-system-component-event-streaming-platform-event-streaming-platform-partition-component-validation-gating
+  name: Validation & Gating Atomic Component (Partition Component (Event Streaming Platform, Event Streaming
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-event-streaming-platform-event-streaming-platform-partition-component-validation-gating/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-administration
+  name: Administration Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-administration/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-execution
+  name: Execution Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-execution/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-intake-capture
+  name: Intake & Capture Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-intake-capture/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-integration-transformation
+  name: Integration & Transformation Atomic Component (Device Twin Component (Device Connectivity, IoT
+    Device Management Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-integration-transformation/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (Device Twin Component (Device Connectivity, IoT Device
+    Management Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-provisioning-lifecycle/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Device Twin Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-device-twin-component-routing-delivery/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-administration
+  name: Administration Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-administration/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-intake-capture
+  name: Intake & Capture Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-intake-capture/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-integration-transformation
+  name: Integration & Transformation Atomic Component (Rules Engine Component (Device Connectivity, IoT
+    Device Management Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-integration-transformation/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-provisioning-lifecycle
+  name: Provisioning & Lifecycle Atomic Component (Rules Engine Component (Device Connectivity, IoT Device
+    Management Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-provisioning-lifecycle/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-routing-delivery
+  name: Routing & Delivery Atomic Component (Rules Engine Component (Device Connectivity, IoT Device Management
+    Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-routing-delivery/
+- id: dea:information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-storage-persistence
+  name: Storage & Persistence Atomic Component (Rules Engine Component (Device Connectivity, IoT Device
+    Management Platform))
+  f_level: F3
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-iot-device-management-platform-device-connectivity-rules-engine-component-storage-persistence/
+- id: dea:information-system-component-broadband-wireless-access-component
+  name: Broadband Wireless Access Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-broadband-wireless-access-component/
+- id: dea:information-system-component-carrier-ethernet-switching-bridging-component
+  name: Carrier Ethernet Switching & Bridging Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-carrier-ethernet-switching-bridging-component/
+- id: dea:information-system-component-internet-of-things-iot-platform
+  name: Internet of Things (IoT) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-internet-of-things-iot-platform/
+- id: dea:information-system-component-optical-transport-network-otn-component
+  name: Optical Transport Network (OTN) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-optical-transport-network-otn-component/
+- id: dea:information-system-component-packet-voice-video-codec-component
+  name: Packet Voice & Video Codec Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-packet-voice-video-codec-component/
+- id: dea:information-system-component-service-communication-proxy-scp-component
+  name: Service Communication Proxy (SCP) Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-service-communication-proxy-scp-component/
+- id: dea:information-system-component-voip-media-gateway-control-component
+  name: VoIP Media Gateway Control Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-voip-media-gateway-control-component/
+- id: dea:information-system-component-wi-fi-access-network-component
+  name: Wi-Fi Access Network Component
+  f_level: F2
+  type: IntegrationComponent
+  status: active
+  path: components/dea:information-system-component-wi-fi-access-network-component/
 change_history:
-  - version: "1.0"
-    date: 2026-10-18
-    cr: CR-IS-CAT-02C
-    note: "Initial domain-level index for the P1 population."
-  - version: "1.1"
-    date: 2026-11-10
-    cr: CR-IS-CAT-02C-P4
-    note: "P4 vendor-neutral component population. 13 records added. Total domain records: 17."
-  - version: "1.2"
-    date: 2026-11-12
-    cr: CR-IS-CAT-02C-P5
-    note: "P5 atomic-component population. 28 F3 records added. Total domain records: 45."
+- version: '1.0'
+  date: 2026-10-18
+  cr: CR-IS-CAT-02C
+  note: Initial domain-level index for the P1 population.
+- version: '1.1'
+  date: 2026-11-10
+  cr: CR-IS-CAT-02C-P4
+  note: 'P4 vendor-neutral component population. 13 records added. Total domain records: 17.'
+- version: '1.2'
+  date: 2026-11-12
+  cr: CR-IS-CAT-02C-P5
+  note: 'P5 atomic-component population. 28 F3 records added. Total domain records: 45.'

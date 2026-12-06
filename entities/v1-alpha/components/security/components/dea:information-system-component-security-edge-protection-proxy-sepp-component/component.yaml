@@ -1,0 +1,11 @@
+id: dea:information-system-component-security-edge-protection-proxy-sepp-component
+type: ApplicationComponent
+name: Security Edge Protection Proxy (SEPP) Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:security
+facets:
+  component_kind: security
+readme: ./README.md

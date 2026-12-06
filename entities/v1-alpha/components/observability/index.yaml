@@ -1,44 +1,67 @@
-# Domain-level index :  observability
-# CR-IS-CAT-02C (2026-10-18). The domain-level index for the
-# Observability domain.
-
 version: 1
 effective: 2026-10-18
 cr: CR-IS-CAT-02C
-
 domain:
   id: iscc:domain:observability
   code: ISCC-08
   name: Observability
-
 components:
-  - id: dea:information-system-component-observability-platform
-    name: Observability Platform
-    f_level: F2
-    type: ApplicationComponent
-    status: active
-    path: components/information-system-component-observability-platform/
-  - id: dea:information-system-component-metrics-collector
-    name: Metrics Collector
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-metrics-collector/
-  - id: dea:information-system-component-log-aggregator
-    name: Log Aggregator
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-log-aggregator/
-  - id: dea:information-system-component-distributed-tracer
-    name: Distributed Tracer
-    f_level: F4
-    type: IntegrationComponent
-    status: active
-    path: components/information-system-component-distributed-tracer/
-
+- id: dea:information-system-component-observability-platform
+  name: Observability Platform
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/information-system-component-observability-platform/
+- id: dea:information-system-component-metrics-collector
+  name: Metrics Collector
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-metrics-collector/
+- id: dea:information-system-component-log-aggregator
+  name: Log Aggregator
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-log-aggregator/
+- id: dea:information-system-component-distributed-tracer
+  name: Distributed Tracer
+  f_level: F4
+  type: IntegrationComponent
+  status: active
+  path: components/information-system-component-distributed-tracer/
+- id: dea:information-system-component-element-management-system-ems-component
+  name: Element Management System (EMS) Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-element-management-system-ems-component/
+- id: dea:information-system-component-fault-supervision-component-telecom-management
+  name: Fault Supervision Component (telecom management)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-fault-supervision-component-telecom-management/
+- id: dea:information-system-component-performance-assurance-component-telecom-management
+  name: Performance Assurance Component (telecom management)
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-performance-assurance-component-telecom-management/
+- id: dea:information-system-component-telecom-qos-assurance-component
+  name: Telecom QoS Assurance Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-telecom-qos-assurance-component/
+- id: dea:information-system-component-tmn-based-network-management-component
+  name: TMN-Based Network Management Component
+  f_level: F2
+  type: ApplicationComponent
+  status: active
+  path: components/dea:information-system-component-tmn-based-network-management-component/
 change_history:
-  - version: "1.0"
-    date: 2026-10-18
-    cr: CR-IS-CAT-02C-P2
-    note: "Initial P2 domain-level index. 3 components (1 F2 + 2-3 F4) per domain."
+- version: '1.0'
+  date: 2026-10-18
+  cr: CR-IS-CAT-02C-P2
+  note: Initial P2 domain-level index. 3 components (1 F2 + 2-3 F4) per domain.

@@ -2,17 +2,41 @@ version: 1
 effective: '2026-10-18'
 cr: CR-IS-CAT-02D
 catalog: dea-catalog-information-system-components
-total_records: 735
+total_records: 884
 conformance_summary:
-  structural_pass: 735
+  structural_pass: 884
   structural_fail: 0
-  semantic_pass: 735
+  semantic_pass: 884
   semantic_fail: 0
   cross_catalogue_pass: 16
-  cross_catalogue_fail: 719
-  governance_pass: 708
+  cross_catalogue_fail: 868
+  governance_pass: 857
   governance_fail: 27
 records:
+- id: dea:information-system-component-access-and-mobility-management-function-amf-component
+  name: Access and Mobility Management Function (AMF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-actuarial-reserving-component
+  name: Actuarial & Reserving Component
+  f_level: F3
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-admissions-enrollment-component
+  name: Admissions & Enrollment Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-agent-orchestrator
   name: Agent Orchestrator
   f_level: F4
@@ -28,6 +52,14 @@ records:
   structural: pass
   semantic: pass
   cross_catalogue: pass
+  governance: pass
+- id: dea:information-system-component-analytics-platform
+  name: Analytics Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
   governance: pass
 - id: dea:information-system-component-api-gateway
   name: API Gateway
@@ -45,6 +77,14 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-api-gateway-platform
+  name: API Gateway Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-api-gateway-rate-limiter
   name: API Gateway Rate Limiter
   f_level: F4
@@ -69,6 +109,54 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-authentication-server-function-ausf-component
+  name: Authentication Server Function (AUSF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-bank-reconciliation-cash-management-component
+  name: Bank Reconciliation & Cash Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-benefits-grants-administration-component
+  name: Benefits & Grants Administration Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-booking-and-scheduling-platform
+  name: Booking and Scheduling Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-broadband-wireless-access-component
+  name: Broadband Wireless Access Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-broadcast-playout-component
+  name: Broadcast Playout Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-build-service
   name: Build Service
   f_level: F4
@@ -77,6 +165,14 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-card-issuing-management-component
+  name: Card Issuing & Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-card-payment-network
   name: Card Payment Network
   f_level: F0
@@ -157,6 +253,30 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-carrier-ethernet-switching-bridging-component
+  name: Carrier Ethernet Switching & Bridging Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-case-social-services-management-component
+  name: Case & Social Services Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-charging-function-chf-component
+  name: Charging Function (CHF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-ci-cd-pipeline
   name: CI/CD Pipeline
   f_level: F4
@@ -165,6 +285,30 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-citizen-registry-identity-component
+  name: Citizen Registry & Identity Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-claims-adjudication-component
+  name: Claims Adjudication Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-claims-clearinghouse-component
+  name: Claims Clearinghouse Component
+  f_level: F3
+  component_domain: iscc:domain:partner-integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-claims-management-system
   name: Claims Management System
   f_level: F0
@@ -225,6 +369,14 @@ records:
   name: Routing & Delivery Atomic Component (Exposure Component (Claims Intake & Adjudication, Claims Management System))
   f_level: F3
   component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-clinical-data-repository-component
+  name: Clinical Data Repository Component
+  f_level: F3
+  component_domain: iscc:domain:data-and-analytics
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -442,6 +594,30 @@ records:
     Platform))
   f_level: F3
   component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-cloud-native-storage-platform
+  name: Cloud Native Storage Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-collections-recovery-component
+  name: Collections & Recovery Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-communication-platform
+  name: Communication Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -728,6 +904,22 @@ records:
     (CI/CD) Platform))
   f_level: F3
   component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-contract-lifecycle-management-component
+  name: Contract Lifecycle Management Component
+  f_level: F3
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-conversational-ai-virtual-assistant-component
+  name: Conversational AI & Virtual Assistant Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -1116,6 +1308,14 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-corporate-performance-planning-component
+  name: Corporate Performance & Planning Component
+  f_level: F3
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-customer-facing-web-application-platform
   name: Customer-Facing Web Application Platform
   f_level: F2
@@ -1123,6 +1323,38 @@ records:
   structural: pass
   semantic: pass
   cross_catalogue: pass
+  governance: pass
+- id: dea:information-system-component-customer-metering-billing-component
+  name: Customer Metering & Billing Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-customer-onboarding-kyc-component
+  name: Customer Onboarding & KYC Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-customer-relationship-management-component
+  name: Customer Relationship Management Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-customer-relationship-management-crm-platform
+  name: Customer Relationship Management (CRM) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
   governance: pass
 - id: dea:information-system-component-customer-relationship-management-crm-system
   name: Customer Relationship Management (CRM) System
@@ -1736,6 +1968,14 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-data-catalog-governance-component
+  name: Data Catalog & Governance Component
+  f_level: F3
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-data-lakehouse-platform
   name: Data Lakehouse Platform
   f_level: F0
@@ -1840,6 +2080,22 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-database-platform
+  name: Database Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-developer-platform-api-management-component
+  name: Developer Platform & API Management Component
+  f_level: F3
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-development-platform
   name: Development Platform
   f_level: F2
@@ -1856,6 +2112,22 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-document-management-platform
+  name: Document Management Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-document-records-management-component
+  name: Document & Records Management Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-e-commerce-platform
   name: E-Commerce Platform
   f_level: F0
@@ -2011,6 +2283,14 @@ records:
 - id: dea:information-system-component-e-commerce-platform-composable-commerce-api-projection-component-routing-delivery
   name: Routing & Delivery Atomic Component (Projection Component (Composable Commerce API, E-Commerce Platform))
   f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-e-commerce-platform-p6
+  name: E-commerce Component
+  f_level: F2
   component_domain: iscc:domain:customer-experience
   structural: pass
   semantic: pass
@@ -2350,6 +2630,22 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-electronic-signature-component
+  name: Electronic Signature Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-element-management-system-ems-component
+  name: Element Management System (EMS) Component
+  f_level: F2
+  component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-email-delivery-platform
   name: Email Delivery Platform
   f_level: F0
@@ -2429,6 +2725,22 @@ records:
   structural: pass
   semantic: pass
   cross_catalogue: pass
+  governance: pass
+- id: dea:information-system-component-energy-trading-scheduling-component
+  name: Energy Trading & Scheduling Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-enterprise-content-collaboration-component
+  name: Enterprise Content Collaboration Component
+  f_level: F3
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
   governance: pass
 - id: dea:information-system-component-enterprise-resource-planning-erp-system
   name: Enterprise Resource Planning (ERP) System
@@ -3552,6 +3864,22 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-enterprise-search-component
+  name: Enterprise Search Component
+  f_level: F3
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-ethernet-pon-access-component
+  name: Ethernet PON Access Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-event-streaming-platform
   name: Event Streaming Platform
   f_level: F0
@@ -3632,6 +3960,30 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-expense-management-component
+  name: Expense Management Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fault-supervision-component-telecom-management
+  name: Fault Supervision Component (telecom management)
+  f_level: F2
+  component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-field-service-management-component
+  name: Field Service Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-financial-messaging-network
   name: Financial Messaging Network
   f_level: F0
@@ -3708,6 +4060,78 @@ records:
   name: Routing & Delivery Atomic Component (Standards Component (Messaging & Connectivity, Financial Messaging Network))
   f_level: F3
   component_domain: iscc:domain:partner-integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fleet-asset-management-component
+  name: Fleet & Asset Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-foreign-exchange-dealing-component
+  name: Foreign Exchange Dealing Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-fraud-detection-aml-screening-component
+  name: Fraud Detection & AML Screening Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-g-fast-dsl-access-component
+  name: G.fast DSL Access Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-general-ledger-accounting-component
+  name: General Ledger & Accounting Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-gnb-central-unit-gnb-cu-component
+  name: gNB Central Unit (gNB-CU) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-gnb-distributed-unit-gnb-du-component
+  name: gNB Distributed Unit (gNB-DU) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-helpdesk-service-ticketing-component
+  name: Helpdesk & Service Ticketing Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-home-subscriber-server-hss-component
+  name: Home Subscriber Server (HSS) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -3938,6 +4362,14 @@ records:
 - id: dea:information-system-component-human-capital-management-hcm-system-human-capital-management-worker-component-execution
   name: Execution Atomic Component (Worker Component (Human Capital Management, Human Capital Management (HCM) System))
   f_level: F3
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-human-resources-administration-component
+  name: Human Resources Administration Component
+  f_level: F2
   component_domain: iscc:domain:employee-experience
   structural: pass
   semantic: pass
@@ -4272,6 +4704,38 @@ records:
   name: Posting & Application Atomic Component (Plan Component (Infrastructure as Code, Infrastructure as Code (IaC) Platform))
   f_level: F3
   component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-insurance-distribution-broker-portal-component
+  name: Insurance Distribution & Broker Portal Component
+  f_level: F3
+  component_domain: iscc:domain:partner-integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-internet-of-things-iot-platform
+  name: Internet of Things (IoT) Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-inventory-management-platform
+  name: Inventory Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-inventory-warehouse-management-component
+  name: Inventory & Warehouse Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -4647,6 +5111,38 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-learning-management-component
+  name: Learning Management Component
+  f_level: F3
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-leave-absence-management-component
+  name: Leave & Absence Management Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-loan-origination-component
+  name: Loan Origination Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-location-management-function-lmf-component
+  name: Location Management Function (LMF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-log-aggregator
   name: Log Aggregator
   f_level: F4
@@ -4655,6 +5151,38 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-loyalty-offers-component
+  name: Loyalty & Offers Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-maintenance-management-component
+  name: Maintenance Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-manufacturing-execution-mrp-component
+  name: Manufacturing Execution & MRP Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-manufacturing-execution-system-component
+  name: Manufacturing Execution System Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-manufacturing-execution-system-mes
   name: Manufacturing Execution System (MES)
   f_level: F0
@@ -4741,6 +5269,38 @@ records:
   governance: pass
 - id: dea:information-system-component-manufacturing-execution-system-mes-manufacturing-execution-dispatch-component-routing-delivery
   name: Routing & Delivery Atomic Component (Dispatch Component (Manufacturing Execution, Manufacturing Execution System (MES)))
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-media-asset-management-component
+  name: Media Asset Management Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-media-resource-function-mrf-component
+  name: Media Resource Function (MRF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-media-streaming-platform
+  name: Media Streaming Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-merchandise-planning-component
+  name: Merchandise Planning Component
   f_level: F3
   component_domain: iscc:domain:core-operations
   structural: pass
@@ -4936,6 +5496,14 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-mobility-management-entity-mme-component
+  name: Mobility Management Entity (MME) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-model-registry
   name: Model Registry
   f_level: F4
@@ -4952,6 +5520,94 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon
+  name: Near-Real-Time RAN Intelligent Controller (Near-RT RIC) Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-network-data-analytics-function-nwdaf-component
+  name: Network Data Analytics Function (NWDAF) Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-network-exposure-function-nef-component
+  name: Network Exposure Function (NEF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-network-repository-function-nrf-component
+  name: Network Repository Function (NRF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-network-resource-provisioning-component-telecom-management
+  name: Network Resource Provisioning Component (telecom management)
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-network-slice-selection-function-nssf-component
+  name: Network Slice Selection Function (NSSF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-nfv-orchestrator-nfvo-component
+  name: NFV Orchestrator (NFVO) Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-ng-pon2-access-component
+  name: NG-PON2 Access Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen
+  name: Non-Real-Time RAN Intelligent Controller (Non-RT RIC) Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-o-ran-distributed-unit-o-du-component
+  name: O-RAN Distributed Unit (O-DU) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-o-ran-radio-unit-o-ru-component
+  name: O-RAN Radio Unit (O-RU) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-observability-platform
   name: Observability Platform
   f_level: F2
@@ -4964,6 +5620,30 @@ records:
   name: OIDC Discovery
   f_level: F4
   component_domain: iscc:domain:security
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-optical-line-termination-olt-component
+  name: Optical Line Termination (OLT) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-optical-network-unit-optical-network-termination-onu-ont-com
+  name: Optical Network Unit / Optical Network Termination (ONU/ONT) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-optical-transport-network-otn-component
+  name: Optical Transport Network (OTN) Component
+  f_level: F2
+  component_domain: iscc:domain:integration
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -4991,6 +5671,22 @@ records:
   structural: pass
   semantic: pass
   cross_catalogue: pass
+  governance: pass
+- id: dea:information-system-component-outage-management-component
+  name: Outage Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-packet-voice-video-codec-component
+  name: Packet Voice & Video Codec Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
   governance: pass
 - id: dea:information-system-component-partner-portal-data-exchange
   name: Partner Portal Data Exchange
@@ -5024,6 +5720,22 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: fail
+- id: dea:information-system-component-password-managers-platform
+  name: Password Managers Component
+  f_level: F2
+  component_domain: iscc:domain:security
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-patient-scheduling-access-component
+  name: Patient Scheduling & Access Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-payment-processing-platform
   name: Payment Processing Platform
   f_level: F0
@@ -5082,6 +5794,14 @@ records:
   governance: pass
 - id: dea:information-system-component-payment-processing-platform-checkout-wallet-authorization-component-intake-capture
   name: Intake & Capture Atomic Component (Authorization Component (Checkout & Wallet, Payment Processing Platform))
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-payment-processing-platform-p6
+  name: Payment Processing Platform
   f_level: F3
   component_domain: iscc:domain:core-operations
   structural: pass
@@ -5220,6 +5940,54 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-pdn-gateway-p-gw-component
+  name: PDN Gateway (P-GW) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-performance-assurance-component-telecom-management
+  name: Performance Assurance Component (telecom management)
+  f_level: F2
+  component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-permits-licensing-component
+  name: Permits & Licensing Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-point-of-sale-component
+  name: Point of Sale Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-point-of-sale-merchandising-component
+  name: Point of Sale & Merchandising Component
+  f_level: F3
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-policy-administration-component
+  name: Policy Administration Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-policy-administration-system
   name: Policy Administration System
   f_level: F0
@@ -5282,6 +6050,78 @@ records:
   name: Validation & Gating Atomic Component (Rating Component (Policy Origination & Administration, Policy Administration
     System))
   f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-policy-and-charging-rules-function-pcrf-component
+  name: Policy and Charging Rules Function (PCRF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-policy-control-function-pcf-component
+  name: Policy Control Function (PCF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-polls-and-events-platform
+  name: Polls and Events Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-port-based-network-access-control-component
+  name: Port-Based Network Access Control Component
+  f_level: F2
+  component_domain: iscc:domain:security
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-practice-management-component
+  name: Practice Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-procurement-purchasing-component
+  name: Procurement & Purchasing Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-project-task-management-component
+  name: Project & Task Management Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-proxy-call-session-control-function-p-cscf-component
+  name: Proxy Call Session Control Function (P-CSCF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-quality-management-component
+  name: Quality Management Component
+  f_level: F2
   component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
@@ -5393,6 +6233,158 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-recruitment-applicant-tracking-component
+  name: Recruitment & Applicant Tracking Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-reservation-inventory-distribution-component
+  name: Reservation & Inventory Distribution Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-robotic-process-automation-component
+  name: Robotic Process Automation Component
+  f_level: F3
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-sales-order-management-component
+  name: Sales Order Management Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-search-engines-platform
+  name: Search Engines Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-security-edge-protection-proxy-sepp-component
+  name: Security Edge Protection Proxy (SEPP) Component
+  f_level: F2
+  component_domain: iscc:domain:security
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-security-platform
+  name: Security Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-service-communication-proxy-scp-component
+  name: Service Communication Proxy (SCP) Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-service-mesh-platform
+  name: Service Mesh Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-serving-call-session-control-function-s-cscf-component
+  name: Serving Call Session Control Function (S-CSCF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-serving-gateway-s-gw-component
+  name: Serving Gateway (S-GW) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-session-management-function-smf-component
+  name: Session Management Function (SMF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-simulation-digital-twin-component
+  name: Simulation & Digital Twin Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-smart-metering-head-end-component
+  name: Smart Metering Head-End Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-sms-function-smsf-component
+  name: SMS Function (SMSF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-streaming-messaging-platform
+  name: Streaming & Messaging Component
+  f_level: F2
+  component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-student-information-system-component
+  name: Student Information System Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-subscription-billing-entitlement-component
+  name: Subscription Billing & Entitlement Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-supply-chain-visibility-component
+  name: Supply Chain Visibility Component
+  f_level: F3
+  component_domain: iscc:domain:partner-integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-supply-chain-visibility-platform
   name: Supply Chain Visibility Platform
   f_level: F0
@@ -5453,6 +6445,30 @@ records:
   name: Reporting & Publication Atomic Component (Milestone Component (Visibility Network, Supply Chain Visibility Platform))
   f_level: F3
   component_domain: iscc:domain:partner-integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-survey-feedback-management-component
+  name: Survey & Feedback Management Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-task-management-to-do-lists-platform
+  name: Task Management & To-do Lists Component
+  f_level: F2
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-tax-statutory-reporting-component
+  name: Tax & Statutory Reporting Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
   cross_catalogue: partial
@@ -5874,6 +6890,46 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-telecom-qos-assurance-component
+  name: Telecom QoS Assurance Component
+  f_level: F2
+  component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-telephony-application-server-tas-component
+  name: Telephony Application Server (TAS) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-ticketing-platform
+  name: Ticketing Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-tmn-based-network-management-component
+  name: TMN-Based Network Management Component
+  f_level: F2
+  component_domain: iscc:domain:observability
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-transport-management-component
+  name: Transport Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-transportation-management-system-tms
   name: Transportation Management System (TMS)
   f_level: F0
@@ -5959,6 +7015,86 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-treasury-liquidity-management-component
+  name: Treasury & Liquidity Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-underwriting-workbench-component
+  name: Underwriting Workbench Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-unified-data-management-udm-component
+  name: Unified Data Management (UDM) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-unified-data-repository-udr-component
+  name: Unified Data Repository (UDR) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-user-plane-function-upf-component
+  name: User Plane Function (UPF) Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-video-surveillance-platform
+  name: Video Surveillance Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-virtualised-infrastructure-manager-vim-component
+  name: Virtualised Infrastructure Manager (VIM) Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-vnf-manager-vnfm-component
+  name: VNF Manager (VNFM) Component
+  f_level: F2
+  component_domain: iscc:domain:development-platform
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-voip-media-gateway-control-component
+  name: VoIP Media Gateway Control Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-warehouse-management-component
+  name: Warehouse Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-warehouse-management-system-wms
   name: Warehouse Management System (WMS)
   f_level: F0
@@ -6034,6 +7170,46 @@ records:
   semantic: pass
   cross_catalogue: partial
   governance: pass
+- id: dea:information-system-component-wealth-portfolio-management-component
+  name: Wealth & Portfolio Management Component
+  f_level: F3
+  component_domain: iscc:domain:core-operations
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-web-servers-platform
+  name: Web Servers Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-website-content-publishing-component
+  name: Website & Content Publishing Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-wi-fi-access-network-component
+  name: Wi-Fi Access Network Component
+  f_level: F2
+  component_domain: iscc:domain:integration
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-wikis-platform
+  name: Wikis Component
+  f_level: F2
+  component_domain: iscc:domain:customer-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
 - id: dea:information-system-component-workflow-orchestration-platform
   name: Workflow Orchestration Platform
   f_level: F0
@@ -6094,6 +7270,22 @@ records:
   name: Routing & Delivery Atomic Component (Executor Component (Workflow Orchestration, Workflow Orchestration Platform))
   f_level: F3
   component_domain: iscc:domain:data-and-analytics
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-workforce-scheduling-component
+  name: Workforce Scheduling Component
+  f_level: F3
+  component_domain: iscc:domain:employee-experience
+  structural: pass
+  semantic: pass
+  cross_catalogue: partial
+  governance: pass
+- id: dea:information-system-component-xgs-pon-line-termination-component
+  name: XGS-PON Line Termination Component
+  f_level: F2
+  component_domain: iscc:domain:core-operations
   structural: pass
   semantic: pass
   cross_catalogue: partial

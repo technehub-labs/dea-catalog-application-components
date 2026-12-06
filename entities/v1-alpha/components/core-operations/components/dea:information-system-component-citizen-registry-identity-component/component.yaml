@@ -1,0 +1,11 @@
+id: dea:information-system-component-citizen-registry-identity-component
+type: ApplicationComponent
+name: Citizen Registry & Identity Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F3
+component_domain: iscc:domain:core-operations
+facets:
+  component_kind: apc
+readme: ./README.md

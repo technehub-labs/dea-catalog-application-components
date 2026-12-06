@@ -1,0 +1,11 @@
+id: dea:information-system-component-element-management-system-ems-component
+type: ApplicationComponent
+name: Element Management System (EMS) Component
+status: active
+version: '1.0'
+effective_date: '2026-12-06'
+f_level: F2
+component_domain: iscc:domain:observability
+facets:
+  component_kind: apc
+readme: ./README.md
