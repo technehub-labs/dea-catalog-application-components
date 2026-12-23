@@ -41,3 +41,6 @@ Snapshot: `~/.hermes/profiles/coder/kanban/dea-metamodel-is-snapshot-2026-10-18.
 | [CR-IS-CAT-02C-P6](CR-IS-CAT-02C-P6-vendor-neutral-archetypes.md) | Vendor-Neutral Archetype Tranche (149 components) | **Landed (this PR)** | Six-gate cadence; tiers ASH 17 / CNCF 29 / ERP 23 / telco 33 (3GPP-ETSI-O-RAN-ITU-IEEE, no TMF) / sector 47; FHIR tier follows in-tranche. 884 records total, conformance reports idempotent. |
 | [CR-IS-CAT-02C-P6A](CR-IS-CAT-02C-P6A-fhir-healthcare-tier.md) | Healthcare Tier Completion (159 FHIR components) | **Landed (this PR)** | P6's healthcare tier: 159 archetypes grounded in the HL7 FHIR R5 resource set; sub-classification denoted; catalogue 1,043 records; reports idempotent. |
 
+## CR-IS-CAT-02G
+
+- **[CR-IS-CAT-02G: CR-024 Declaration Contract and Consumer Baseline](./CR-IS-CAT-02G-cr024-declaration-contract-and-consumer-baseline.md)** - owner confirmation of the component declaration path, identifier, lifecycle/referenceability policy, admission checks, immutable consumer pinning and reconciliation of the catalogue index to the 1,043-record conformance inventory.
