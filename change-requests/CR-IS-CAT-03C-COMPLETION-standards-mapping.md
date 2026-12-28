@@ -93,8 +93,8 @@ The following are the specific publications used in the mapping. Retrieval date 
 | Authority | Exact source and edition | Relevant scope | Mapping use and limitation |
 |---|---|---|---|
 | 3GPP via ETSI | 3GPP TS 23.501 V18.12.0, Release 18, *System architecture for the 5G System (5GS)* | 5GS architecture and network functions | System and NF architecture. Does not prove an APC implementation. |
-| 3GPP via ETSI | 3GPP TS 23.502 V18.11.0, Release 18, *Procedures for the 5G System (5GS)* | 5GS procedures and interactions | Procedure context for network functions. Procedures are not components. |
-| 3GPP via ETSI | 3GPP TS 23.503 V18.11.0, Release 18, *Policy and charging control framework for the 5G System (5GS)* | Policy and charging control | Policy control responsibilities and rules. Not a payment processing taxonomy. |
+| 3GPP via ETSI | 3GPP TS 23.502 V18.14.0, Release 18, *Procedures for the 5G System (5GS)* | 5GS procedures and interactions | Procedure context for network functions. Procedures are not components. |
+| 3GPP via ETSI | 3GPP TS 23.503 V18.12.0, Release 18, *Policy and charging control framework for the 5G System (5GS)* | Policy and charging control | Policy control responsibilities and rules. Not a payment processing taxonomy. |
 | 3GPP via ETSI | 3GPP TS 23.401 V19.6.0, Release 19, *General Packet Radio Service (GPRS) enhancements for E-UTRAN access* | EPC architecture and procedures | LTE/EPC system boundary and functions. |
 | 3GPP via ETSI | 3GPP TS 29.500 V18.10.0, Release 18, *Technical Realization of Service Based Architecture* | NF services and service-based interfaces | Explicitly distinguishes NF services and SBIs from network functions. |
 | ETSI / O-RAN | ETSI TS 104 301 V7.0.0 (2026-10), *O-RAN Near-RT RIC Architecture*, O-RAN.WG3.TS.RICARCH-R004-v07.00 | Near-RT RIC platform, xApps, A1/E2/O1 and procedures | Architecture and interface boundary evidence. |
@@ -113,8 +113,8 @@ The following are the specific publications used in the mapping. Retrieval date 
 ### 4.1 Publication URLs
 
 - TS 23.501 V18.12.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123501/18.12.00_60/ts_123501v181200p.pdf
-- TS 23.502 V18.11.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123502/18.11.00_60/ts_123502v181100p.pdf
-- TS 23.503 V18.11.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123503/18.11.00_60/ts_123503v181100p.pdf
+- TS 23.502 V18.14.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123502/18.14.00_60/ts_123502v181400p.pdf
+- TS 23.503 V18.12.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123503/18.12.00_60/ts_123503v181200p.pdf
 - TS 23.401 V19.6.0: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/19.6.00_60/ts_123401v196000p.pdf
 - TS 29.500 V18.10.0: https://www.etsi.org/deliver/etsi_ts/129500_129599/129500/18.10.00_60/ts_129500v181000p.pdf
 - O-RAN Near-RT RIC: https://www.etsi.org/deliver/etsi_ts/104300_104399/104301/07.00.00_60/ts_104301v070000p.pdf
@@ -136,7 +136,7 @@ The selected 3GPP editions are explicit, fixed mapping editions, not a claim tha
 
 ### 5.1 5GC system and network function coverage
 
-TS 23.501 V18.12.0 is the architecture source. TS 23.502 V18.11.0 supplies procedure context. TS 23.503 V18.11.0 supplies policy and charging control context. TS 29.500 V18.10.0, especially clauses 4.1 and 4.2, distinguishes network-function services from service-based interfaces.
+TS 23.501 V18.12.0 is the architecture source. TS 23.502 V18.14.0 supplies procedure context. TS 23.503 V18.12.0 supplies policy and charging control context. TS 29.500 V18.10.0, especially clauses 4.1 and 4.2, distinguishes network-function services from service-based interfaces.
 
 | Standard construct | Baseline record | Baseline path | Outcome | Semantic assessment |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ The above are direct candidate correspondences between named 3GPP NFs and existi
 |---|---|---|---|
 | EPC system and procedures, TS 23.401 V19.6.0 | `dea:information-system-component-mobile-core-network-epc-5gc` | Broader match | The F0 name combines EPC and 5GC. The record README states both. Release-specific EPC coverage should be retained as a distinct evidence row from 5GC. |
 | EPC PCRF, TS 23.401 V19.6.0 | `dea:information-system-component-policy-and-charging-rules-function-pcrf-component` | Direct candidate | The record README explicitly cites TS 23.401 as its normative source and lists EPC vendor implementation leads. The dedicated PCC architecture source TS 23.203 is supplementary and is not used as a completed mapping in this tranche. |
-| 5GC policy and charging, TS 23.503 V18.11.0 | PCF record above | Direct candidate | 5GC PCF is not the same function as EPC PCRF. |
+| 5GC policy and charging, TS 23.503 V18.12.0 | PCF record above | Direct candidate | 5GC PCF is not the same function as EPC PCRF. |
 | Charging and online charging decomposition | `dea:information-system-component-mobile-core-network-epc-5gc-charging-function`; `dea:information-system-component-mobile-core-network-epc-5gc-charging-function-online-charging-component`; CHF record | Partial and multiple-record coverage | Charging architecture spans network charging, charging data, online charging and BSS mediation. It must not be flattened into one generic billing or payment system. |
 | BSS mediation and charging | `dea:information-system-component-telecom-business-support-system-bss-mediation-charging`; mediation child | Partial coverage | Mediation and charging-data processing are distinct from 5GC CHF and enterprise billing. Full record inspection remains a CR-03D corroboration input, not a reason to merge. |
 | 5GC SBI services and APIs, TS 29.500 V18.10.0 clauses 4.1 and 4.2 | No separate APC asserted | Not an APC construct | TS 29.500 describes NF services and service-based interfaces. These are not additional APCs merely because a network function exposes them. |
