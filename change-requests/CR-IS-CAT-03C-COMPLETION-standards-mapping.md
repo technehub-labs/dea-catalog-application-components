@@ -58,10 +58,10 @@ The scan used canonical identifiers and name/alias families covering mobile core
 
 The following record families were inspected at the pinned baseline, including their `component.yaml` and README definitions where present:
 
-- Mobile core system class and named 5GC function APC records: AMF, SMF, UPF, NRF, PCF, UDM, UDR, AUSF, NEF, NSSF and CHF; EPC PCRF; the mobile core parent and its four component groups.
+- Mobile core system class and named 5GC function APC records: AMF, SMF, UPF, NRF, PCF, UDM, UDR, AUSF, NEF, NSSF and CHF; EPC PCRF; the mobile core parent and the charging group used in the mapping.
 - Near-RT RIC and Non-RT RIC records in Data and Analytics.
 - Card Payment Network, Authorization, Clearing & Settlement and Auth Component.
-- Payment Processing Platform and its decomposition.
+- Payment Processing Platform and the Payments/Tokenisation component.
 - Core Banking System Payments & Financial Messaging component group.
 - Financial Messaging Network, Messaging & Connectivity and Standards Component.
 - Order Management System.
