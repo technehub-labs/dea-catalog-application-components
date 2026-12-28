@@ -56,7 +56,7 @@ This is a reproducible index search description, not a claim that every lexical 
 | NEF | `dea:information-system-component-network-exposure-function-nef-component` | `entities/v1-alpha/components/core-operations/components/dea:information-system-component-network-exposure-function-nef-component/component.yaml` | Active F2 ApplicationComponent; apc facet. |
 | NSSF | `dea:information-system-component-network-slice-selection-function-nssf-component` | `entities/v1-alpha/components/core-operations/components/dea:information-system-component-network-slice-selection-function-nssf-component/component.yaml` | Active F2 ApplicationComponent; apc facet. |
 | CHF | `dea:information-system-component-charging-function-chf-component` | `entities/v1-alpha/components/core-operations/components/dea:information-system-component-charging-function-chf-component/component.yaml` | Active F2 ApplicationComponent; apc facet. |
-| PCRF | `dea:information-system-component-policy-and-charging-rules-function-pcrf-component` | `entities/v1-alpha/components/core-operations/components/dea:information-system-component-policy-and-charging-rules-function-pcrf-component/component.yaml` | Active F2 ApplicationComponent; exact TS 23.203 edition not pinned in this tranche. |
+| PCRF | `dea:information-system-component-policy-and-charging-rules-function-pcrf-component` | `entities/v1-alpha/components/core-operations/components/dea:information-system-component-policy-and-charging-rules-function-pcrf-component/component.yaml` and README | Active F2 ApplicationComponent. README cites TS 23.401 and lists Ericsson EPC, Nokia EPC, Huawei CloudEPC and Mavenir EPC. Dedicated TS 23.203 PCC source edition is not pinned here. |
 | Near-RT RIC | `dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon` | `entities/v1-alpha/components/data-and-analytics/components/dea:information-system-component-near-real-time-ran-intelligent-controller-near-rt-ric-compon/component.yaml`; matching README | Active F2 ApplicationComponent, but `component_kind: data`; README calls it telco network-function archetype. |
 | Non-RT RIC | `dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen` | `entities/v1-alpha/components/data-and-analytics/components/dea:information-system-component-non-real-time-ran-intelligent-controller-non-rt-ric-componen/component.yaml`; matching README | Active F2 ApplicationComponent, but `component_kind: data`; README calls it telco network-function archetype. |
 | Card Payment Network | `dea:information-system-component-card-payment-network` | `entities/v1-alpha/components/core-operations/components/information-system-component-card-payment-network/component.yaml`; matching README | F0 APC; contains one F1 Authorization, Clearing & Settlement group. |
@@ -98,8 +98,8 @@ This is a reproducible index search description, not a claim that every lexical 
 ### 5.1 Mobile network and O-RAN
 
 1. The mobile core F0 APC record is a vendor-neutral EPC/5GC system class with four required groups: charging, mobility/session, policy control and subscriber data management.
-2. Active F2 APC records exist for AMF, SMF, UPF, NRF, PCF, UDM, UDR, AUSF, NEF, NSSF and CHF.
-3. The PCRF F2 APC record exists. Its exact TS 23.203 edition and clauses were not verified and it is not counted as a completed clause-pinned mapping.
+2. Active F2 APC records exist for AMF, SMF, UPF, NRF, PCF, UDM, UDR, AUSF, NEF, NSSF and CHF. Their README files describe vendor-neutral telco network-function archetypes and cite 3GPP TS 23.501 as the normative source. They list Ericsson, Nokia, Mavenir, Samsung and Huawei 5G Core as vendor implementation leads; these remain unverified product leads for CR-03D.
+3. The PCRF F2 APC record exists. Its README cites TS 23.401, now pinned to V19.6.0, and lists EPC implementation leads. The dedicated TS 23.203 PCC architecture edition and clauses remain unpinned and are not counted as a completed mapping.
 4. TS 29.500 clauses 4.1 and 4.2 distinguish NF services and service-based interfaces from the NF itself.
 5. Both Near-RT RIC and Non-RT RIC APC records exist in Data and Analytics. Their `component_kind: data` facets appear misaligned with their README definition as telecom network-function archetypes. This is an unresolved record-level facet alignment issue, not a reason to edit the record here.
 6. ETSI TS 104 301 V7.0.0 specifies Near-RT RIC platform architecture, xApps and external interfaces. Its clauses 8 and 9 make interface and API boundaries explicit.
@@ -155,7 +155,7 @@ A lexical miss may be caused by a different name, decomposition or classificatio
 
 | ID | Residual action | Owner | Gate |
 |---|---|---|---|
-| RA-01 | Retrieve exact official TS 23.203 edition and clause references for PCRF | CR-03C research owner | Before claiming PCRF standards match |
+| RA-01 | Retrieve exact official TS 23.203 edition and clause references as supplementary PCC architecture evidence for PCRF; retain TS 23.401 V19.6.0 as the normative source cited by the existing record README | CR-03C research owner | Before claiming the supplementary TS 23.203 mapping |
 | RA-02 | Inspect and resolve Near-RT RIC and Non-RT RIC `component_kind: data` versus APC definition through a separate CR | Catalogue governance | Before any RIC classification change |
 | RA-03 | Review ETSI TS 103 982 V14.0.0 architecture clauses and record any additional clause-level detail needed for a later conformance assessment | CR-03C research owner | Before normative conformance claim |
 | RA-04 | Establish software versus hardware boundaries for O-CU, O-DU and O-RU through product architecture evidence | CR-03D | Before any candidate admission |
