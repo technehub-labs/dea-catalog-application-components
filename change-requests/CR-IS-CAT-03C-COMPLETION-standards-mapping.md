@@ -98,7 +98,8 @@ The following are the specific publications used in the mapping. Retrieval date 
 | 3GPP via ETSI | 3GPP TS 23.401 V17.10.0, Release 17, *General Packet Radio Service (GPRS) enhancements for E-UTRAN access* | EPC architecture and procedures | LTE/EPC system boundary and functions. |
 | 3GPP via ETSI | 3GPP TS 29.500 V18.10.0, Release 18, *Technical Realization of Service Based Architecture* | NF services and service-based interfaces | Explicitly distinguishes NF services and SBIs from network functions. |
 | ETSI / O-RAN | ETSI TS 104 301 V7.0.0 (2026-10), *O-RAN Near-RT RIC Architecture*, O-RAN.WG3.TS.RICARCH-R004-v07.00 | Near-RT RIC platform, xApps, A1/E2/O1 and procedures | Architecture and interface boundary evidence. |
-| ETSI / O-RAN | ETSI TS 104 230 V10.0.0 (2026-02), O-RAN Non-RT RIC related specification | Non-RT RIC framework, rApps, R1 and A1 concepts | Logical-function and framework boundary. The exact document title and scope must be read from the ETSI cover page before normative use. |
+| ETSI / O-RAN | ETSI TS 103 982 V8.0.0 (2024-10), O-RAN Architecture Description | O-RAN architecture, including Non-RT RIC as a logical function within SMO, the Non-RT RIC framework and rApps | Architecture and logical-function boundary. Does not establish a deployable APC by itself. |
+| ETSI / O-RAN | ETSI TS 104 230 V10.0.0 (2026-02), O-RAN R1 interface Use Cases and Requirements | R1 use cases, rApp interactions and service requirements | R1 interface and service evidence only; not the Non-RT RIC architecture specification. |
 | CPMI and IOSCO via BIS | *Principles for Financial Market Infrastructures*, April 2012, CPMI Papers 101 | Payment systems, CSDs, SSSs, CCPs and trade repositories | Defines FMI categories and principles. It is not a software component catalogue. |
 | FIX Trading Community | FIX Latest online specification, EP284 snapshot as exposed by the official archive on retrieval date | Trading-related messages, market data and securities reference data | Protocol and message semantics only. Not an OMS, exchange or market data system implementation. |
 | ISO 20022 | Official message definition catalogue, Payments Clearing and Settlement and Payments Initiation message sets; catalogue last updated 2026-03-19 | pacs and pain message families | Message schemas and business semantics. Not payment execution software. |
@@ -353,7 +354,7 @@ The following work is not represented as completed and must not be inferred from
 
 1. The exact TS 23.203 edition and clause mapping for the EPC PCRF record remains unpinned.
 2. No detailed O-CU, O-DU or O-RU component-level source mapping is asserted. Their software versus hardware boundary needs product architecture evidence.
-3. The O-RAN Non-RT RIC source edition is not used as a normative clause-level mapping in this register. The official O-RAN/ETSI publication must be pinned before making a detailed conformance statement.
+3. The Non-RT RIC architecture is pinned to ETSI TS 103 982 V8.0.0. The mapping uses its definition of Non-RT RIC as a logical function and does not claim a deployable product conformance assessment.
 4. Financial-market index scanning does not establish a true gap. Vendor-product and system architecture corroboration remains necessary.
 5. No EMV payment tokenisation specification edition is used as evidence for the tokenisation APC in this tranche.
 6. Enterprise-system mapping is representative, not an exhaustive mapping of every enterprise standard and every catalogue record.
