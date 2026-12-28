@@ -98,7 +98,7 @@ The following are the specific publications used in the mapping. Retrieval date 
 | 3GPP via ETSI | 3GPP TS 23.401 V17.10.0, Release 17, *General Packet Radio Service (GPRS) enhancements for E-UTRAN access* | EPC architecture and procedures | LTE/EPC system boundary and functions. |
 | 3GPP via ETSI | 3GPP TS 29.500 V18.10.0, Release 18, *Technical Realization of Service Based Architecture* | NF services and service-based interfaces | Explicitly distinguishes NF services and SBIs from network functions. |
 | ETSI / O-RAN | ETSI TS 104 301 V7.0.0 (2026-10), *O-RAN Near-RT RIC Architecture*, O-RAN.WG3.TS.RICARCH-R004-v07.00 | Near-RT RIC platform, xApps, A1/E2/O1 and procedures | Architecture and interface boundary evidence. |
-| ETSI / O-RAN | ETSI TS 103 982 V8.0.0 (2024-10), O-RAN Architecture Description | O-RAN architecture, including Non-RT RIC as a logical function within SMO, the Non-RT RIC framework and rApps | Architecture and logical-function boundary. Does not establish a deployable APC by itself. |
+| ETSI / O-RAN | ETSI TS 103 982 V14.0.0 (2026-03), O-RAN Architecture Description | O-RAN architecture, including Non-RT RIC as a logical function within SMO, the Non-RT RIC framework and rApps | Architecture and logical-function boundary. Does not establish a deployable APC by itself. |
 | ETSI / O-RAN | ETSI TS 104 230 V10.0.0 (2026-02), O-RAN R1 interface Use Cases and Requirements | R1 use cases, rApp interactions and service requirements | R1 interface and service evidence only; not the Non-RT RIC architecture specification. |
 | CPMI and IOSCO via BIS | *Principles for Financial Market Infrastructures*, April 2012, CPMI Papers 101 | Payment systems, CSDs, SSSs, CCPs and trade repositories | Defines FMI categories and principles. It is not a software component catalogue. |
 | FIX Trading Community | FIX Latest online specification, EP284 snapshot as exposed by the official archive on retrieval date | Trading-related messages, market data and securities reference data | Protocol and message semantics only. Not an OMS, exchange or market data system implementation. |
@@ -180,6 +180,10 @@ The complete baseline index scan identified both RIC records in Data and Analyti
 | O-CU-CP and O-CU-UP | No distinct APC identified in the ten-index scan | N/A | No identified match | CU control-plane and user-plane functions are RAN software-function constructs. Search results did not establish a separate catalogue record. This is a discovery lead only. |
 | O-DU | No distinct APC identified in the ten-index scan | N/A | No identified match | Distinguish O-DU software responsibility from server, accelerator and radio infrastructure. |
 | O-RU | No distinct APC identified in the ten-index scan | N/A | No identified match | O-RU is closely coupled to radio hardware and physical-layer responsibilities. Do not assume it is a standalone APC. |
+| O-CU-CP | No distinct APC identified | No identified match | ETSI TS 103 982 V14.0.0 clause 5.3.3 defines the logical node hosting RRC and control-plane PDCP. It may be implemented as a software network function, but the baseline scan found no distinct APC record. |
+| O-CU-UP | No distinct APC identified | No identified match | Clause 5.3.4 defines the logical node hosting user-plane PDCP and SDAP. Distinguish software function from hosting infrastructure. |
+| O-DU | No distinct APC identified | No identified match | Clause 5.3.5 defines the logical node hosting RLC, MAC and High-PHY. A software implementation may be an APC candidate, but no baseline record was identified. |
+| O-RU | No distinct APC identified | Classification unresolved | Clause 5.3.6 defines the logical radio unit hosting Low-PHY and RF processing. The specification states that O-RU virtualization is not supported in the described architecture. Hardware and embedded software boundaries require product evidence before APC classification. |
 | xApps and rApps | No separate APC asserted | Not an APC construct by default | Applications hosted within the RIC architecture. They may be independently deployable software in some implementations, but the O-RAN logical construct alone is not sufficient to create catalogue records. |
 | A1, E2, O1, R1 interfaces and API procedures | No separate APC asserted | Not an APC construct | Interface specifications and API procedures are Integration Interface or service-contract candidates, not APCs. |
 
@@ -354,7 +358,7 @@ The following work is not represented as completed and must not be inferred from
 
 1. The exact TS 23.203 edition and clause mapping for the EPC PCRF record remains unpinned.
 2. No detailed O-CU, O-DU or O-RU component-level source mapping is asserted. Their software versus hardware boundary needs product architecture evidence.
-3. The Non-RT RIC architecture is pinned to ETSI TS 103 982 V8.0.0. The mapping uses its definition of Non-RT RIC as a logical function and does not claim a deployable product conformance assessment.
+3. The Non-RT RIC and overall O-RAN architecture are pinned to ETSI TS 103 982 V14.0.0 (2026-03), especially clause 3.1 for terms, clause 5.1 for architecture and clauses 5.3.1 to 5.3.6 for SMO, O-CU-CP, O-CU-UP, O-DU and O-RU. The mapping identifies logical architecture elements and does not claim deployable product conformance.
 4. Financial-market index scanning does not establish a true gap. Vendor-product and system architecture corroboration remains necessary.
 5. No EMV payment tokenisation specification edition is used as evidence for the tokenisation APC in this tranche.
 6. Enterprise-system mapping is representative, not an exhaustive mapping of every enterprise standard and every catalogue record.
