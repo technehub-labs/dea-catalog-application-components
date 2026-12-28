@@ -86,7 +86,7 @@ This is a reproducible index search description, not a claim that every lexical 
 | PFMI-2012 | CPMI-IOSCO PFMI, April 2012 | https://www.bis.org/publications/principles-financial-market-infrastructures | Principles 5, 6, 8, 9, 11, 16 and 24 | FMI types and risk responsibilities | Vendor software product taxonomy |
 | FIX-LATEST | FIX Latest, EP284 as shown by official archive on 2026-12-28 | https://archive.fixtrading.org/online-specification/ | Pre-trade, market data and securities reference data message definitions | Trading message semantics | OMS, EMS, exchange or data platform implementation |
 | ISO20022-MSG | Official catalogue, message sets last updated 2026-03-19 | https://www.iso20022.org/iso-20022-message-definitions | pacs Payments Clearing and Settlement; pain Payments Initiation | Payment message definitions | Payment system or processor implementation |
-| EMV-3DS | Protocol and Core Functions v2.3.1.1, 2023-05-30 | https://www.emvco.com/dynamic/emv-3-d-secure-whitepaper-v2/3-d-secure-documentation/3-d-secure-specification-v2-3-1/ | 3DS protocol and core functions | Authentication protocol semantics | Card scheme, issuer ACS or acquirer implementation |
+| EMV-3DS | Protocol and Core Functions v2.3.1.1, 2023-05-30 | https://www.emvco.com/documents-search/?post_id=90915&type=specifications | 3DS protocol and core functions | Authentication protocol semantics | Card scheme, issuer ACS or acquirer implementation |
 | W3C-PR | Payment Request API Recommendation 2022-09-08 | https://www.w3.org/TR/2022/REC-payment-request-20220908/ | Payment Request API | Browser payment request interface | Commerce platform APC |
 | W3C-PR-DRAFT | Payment Request API Candidate Recommendation Draft 2026-11-17 | https://www.w3.org/TR/payment-request/ | Current draft status and API semantics | Current standards work | Replacement of the 2022 Recommendation without status assessment |
 | GS1-EPCIS | EPCIS 2.0.1, 2025-07-01 | https://ref.gs1.org/standards/epcis/archive | Visibility event data | Supply-chain event model | Supply-chain visibility platform implementation |
@@ -108,8 +108,8 @@ This is a reproducible index search description, not a claim that every lexical 
 
 ### 5.2 Financial markets
 
-1. PFMI identifies payment systems, CSDs, SSSs, CCPs and trade repositories as FMI categories.
-2. FIX Latest is a protocol and message specification for trading-related communication. It includes market data and securities reference data messages.
+1. PFMI identifies payment systems, CSDs, SSSs, CCPs and trade repositories as FMI categories. Its explanatory note says that, in general, PFMI does not address trading exchanges or trade execution facilities.
+2. FIX Latest is a protocol and message specification for trading-related communication. The official archive identifies EP284 as the FIX Latest baseline and includes market data and securities reference data messages. Later extension packs are published separately and are not silently folded into the EP284 snapshot.
 3. ISO 20022 has securities and payments message sets. Messages are not market infrastructure software.
 4. Existing Order Management System record is generic and describes order capture, orchestration, fulfilment and acknowledgement.
 5. Energy Trading and Scheduling is not a securities trading venue.
