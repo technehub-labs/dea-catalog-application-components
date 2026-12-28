@@ -104,7 +104,7 @@ The following are the specific publications used in the mapping. Retrieval date 
 | FIX Trading Community | FIX Latest online specification, EP284 snapshot as exposed by the official archive on retrieval date | Trading-related messages, market data and securities reference data | Protocol and message semantics only. Not an OMS, exchange or market data system implementation. |
 | ISO 20022 | Official message definition catalogue, Payments Clearing and Settlement and Payments Initiation message sets; catalogue last updated 2026-03-19 | pacs and pain message families | Message schemas and business semantics. Not payment execution software. |
 | EMVCo | EMV 3-D Secure Protocol and Core Functions Specification v2.3.1.1, published 2023-05-30 | Card-not-present authentication protocol | Authentication protocol and message flow. Not an issuer ACS or merchant system by itself. |
-| W3C | Payment Request API Recommendation, 2022-09-08; current Candidate Recommendation Draft dated 2026-11-17 | Browser-mediated payment request API | Web API contract. Explicitly not an APC. |
+| W3C | Payment Request API Recommendation, 2022-09-08 | Browser-mediated payment request API | Web API contract. Explicitly not an APC. |
 | GS1 | EPCIS 2.0.1, published 2025-07-01 | Supply-chain visibility event data sharing | Data model and interface semantics. Not a visibility platform implementation. |
 | OASIS | Universal Business Language 2.4, OASIS Standard, 2024-06-20 | Order, invoice, despatch and other business documents | Business document model and schemas. Not an ERP, commerce or procurement system. |
 | HL7 International | FHIR R5 5.0.0, published 2023-03-26, Trial Use | Healthcare data exchange resources and RESTful exchange | Interoperability and data semantics. Not an EHR implementation. |
@@ -123,9 +123,8 @@ The following are the specific publications used in the mapping. Retrieval date 
 - FIX Latest: https://archive.fixtrading.org/online-specification/
 - FIX supported versions: https://fixtrading.org/supported-versions-of-the-fix-protocol/
 - ISO 20022 message definitions: https://www.iso20022.org/iso-20022-message-definitions
-- EMV 3DS v2.3.1.1: https://www.emvco.com/dynamic/emv-3-d-secure-whitepaper-v2/3-d-secure-documentation/3-d-secure-specification-v2-3-1/
+- EMV 3DS v2.3.1.1: https://www.emvco.com/documents-search/?post_id=90915&type=specifications
 - W3C Payment Request API Recommendation: https://www.w3.org/TR/2022/REC-payment-request-20220908/
-- W3C current draft: https://www.w3.org/TR/payment-request/
 - GS1 EPCIS archive: https://ref.gs1.org/standards/epcis/archive
 - OASIS UBL 2.4: https://docs.oasis-open.org/ubl/os-UBL-2.4/UBL-2.4.html
 - HL7 FHIR R5: https://hl7.org/fhir/R5/
@@ -195,7 +194,7 @@ The Near-RT RIC specification provides detailed interface and procedure definiti
 
 ### 6.1 Authority interpretation
 
-PFMI applies to systemically important payment systems, central securities depositories, securities settlement systems, central counterparties and trade repositories. The relevant principles include:
+PFMI applies to systemically important payment systems, central securities depositories, securities settlement systems, central counterparties and trade repositories. Its explanatory note also says that, in general, the principles do not address trading exchanges or trade execution facilities. The relevant principles include:
 
 - Principle 1: Legal basis.
 - Principle 2: Governance.
@@ -224,7 +223,7 @@ PFMI applies to systemically important payment systems, central securities depos
 
 PFMI identifies infrastructure system categories and risk principles. It does not define OMS, EMS, matching engine or market-data software as Application Components.
 
-FIX Latest is a trading-related messaging protocol. Its online specification includes pre-trade, market data and securities reference data message definitions. FIX messages and sessions are not trading systems.
+FIX Latest is a trading-related messaging protocol. Its online specification includes pre-trade, market data and securities reference data message definitions. FIX messages and sessions are not trading systems. The official archive identifies EP284 as the current FIX Latest baseline; later extension packs are listed separately and are not silently folded into the EP284 snapshot.
 
 ISO 20022 includes payments, securities settlement, asset servicing, account management and reference data message sets. Message models do not establish the existence of a CSD, SSS, CCP, custody platform or trading venue.
 
@@ -276,7 +275,7 @@ There is a wording inconsistency: the root README calls it a generic application
 | Clearing and settlement | Card network F1 group | Partial coverage | Both are named in the F1 group, but the only child is Auth Component. This is a decomposition coverage issue, not a reason to create records in this CR. |
 | Instant payments and A2A | Core Banking Payments & Financial Messaging, SEPA child | Partial / unresolved | Existing core-banking payment group and SEPA component are adjacent. SEPA is a scheme and rule framework, not an instant payment system by itself. No distinct instant payment infrastructure APC was identified. |
 | Payment initiation messages | ERP Payment Engine and Payment Format; ISO 20022 pain | Partial coverage | ERP components initiate and format payments. pain message definitions are data/interface artefacts, not payment execution components. |
-| Payment clearing and settlement messages | ISO 20022 pacs | Not an APC construct | Message set includes pacs.002, pacs.003, pacs.004, pacs.007, pacs.008, pacs.009, pacs.010 and pacs.028. These are message definitions. |
+| Payment clearing and settlement messages | ISO 20022 pacs | Not an APC construct | Message set includes pacs.002.001.16, pacs.003.001.12, pacs.004.001.15, pacs.007.001.14, pacs.008.001.14, pacs.009.001.13, pacs.010.001.06 and pacs.028.001.07. Payments Initiation includes pain.001.001.13, pain.002.001.15, pain.007.001.13 and pain.008.001.12. These are message definitions. |
 
 ### 7.3 Payment boundary conclusion
 
