@@ -101,9 +101,9 @@ This is a reproducible index search description, not a claim that every lexical 
 2. Active F2 APC records exist for AMF, SMF, UPF, NRF, PCF, UDM, UDR, AUSF, NEF, NSSF and CHF.
 3. The PCRF F2 APC record exists. Its exact TS 23.203 edition and clauses were not verified and it is not counted as a completed clause-pinned mapping.
 4. TS 29.500 clauses 4.1 and 4.2 distinguish NF services and service-based interfaces from the NF itself.
-5. Both Near-RT RIC and Non-RT RIC APC records exist in Data and Analytics. Their `component_kind: data` facets conflict with their README definition as telecom network-function archetypes. This is an unresolved record-level classification issue, not a reason to edit the record here.
+5. Both Near-RT RIC and Non-RT RIC APC records exist in Data and Analytics. Their `component_kind: data` facets appear misaligned with their README definition as telecom network-function archetypes. This is an unresolved record-level facet alignment issue, not a reason to edit the record here.
 6. ETSI TS 104 301 V7.0.0 specifies Near-RT RIC platform architecture, xApps and external interfaces. Its clauses 8 and 9 make interface and API boundaries explicit.
-7. ETSI TS 103 982 V8.0.0 describes Non-RT RIC as a logical function in the SMO framework, including the framework and rApps. ETSI TS 104 230 V10.0.0 is used only for R1 interface use cases and requirements.
+7. ETSI TS 103 982 V14.0.0 describes Non-RT RIC as a logical function in the SMO framework, including the framework and rApps. ETSI TS 104 230 V10.0.0 is used only for R1 interface use cases and requirements.
 8. No distinct O-CU-CP, O-CU-UP, O-DU or O-RU APC was identified in the ten-index search. These remain no-match leads. Hardware and software boundaries require vendor evidence.
 
 ### 5.2 Financial markets
@@ -157,7 +157,7 @@ A lexical miss may be caused by a different name, decomposition or classificatio
 |---|---|---|---|
 | RA-01 | Retrieve exact official TS 23.203 edition and clause references for PCRF | CR-03C research owner | Before claiming PCRF standards match |
 | RA-02 | Inspect and resolve Near-RT RIC and Non-RT RIC `component_kind: data` versus APC definition through a separate CR | Catalogue governance | Before any RIC classification change |
-| RA-03 | Review ETSI TS 103 982 V8.0.0 architecture clauses and record any additional clause-level detail needed for a later conformance assessment | CR-03C research owner | Before normative conformance claim |
+| RA-03 | Review ETSI TS 103 982 V14.0.0 architecture clauses and record any additional clause-level detail needed for a later conformance assessment | CR-03C research owner | Before normative conformance claim |
 | RA-04 | Establish software versus hardware boundaries for O-CU, O-DU and O-RU through product architecture evidence | CR-03D | Before any candidate admission |
 | RA-05 | Corroborate securities-market system families across at least three independent vendor implementations | CR-03D | Before admission proposal |
 | RA-06 | Corroborate issuer/acquirer, switching, instant payment and A2A system boundaries | CR-03D | Before admission proposal |
