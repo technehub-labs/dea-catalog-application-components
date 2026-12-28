@@ -256,7 +256,7 @@ There is a wording inconsistency: the root README calls it a generic application
 - EMV 3-D Secure v2.3.1.1 specifies protocol and core functions for authentication in card-not-present payment flows. It is not a card network or payment processor.
 - ISO 20022 pacs messages represent payment clearing and settlement messages. pain messages represent payment initiation. Neither message family is a payment system.
 - PFMI covers systemically important payment systems and settlement arrangements.
-- W3C Payment Request API Recommendation 2022 and its 2026 Candidate Recommendation Draft describe a browser-mediated API between merchants, users and payment methods. The API is not an APC.
+- W3C Payment Request API Recommendation 2022 describes a browser-mediated API between merchants, users and payment methods. The API is not an APC.
 - PCI SSC standards remain security and control evidence only. They are not used as payment-system taxonomy.
 
 ### 7.2 Baseline mapping
