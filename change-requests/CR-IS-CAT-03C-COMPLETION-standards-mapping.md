@@ -92,10 +92,10 @@ The following are the specific publications used in the mapping. Retrieval date 
 
 | Authority | Exact source and edition | Relevant scope | Mapping use and limitation |
 |---|---|---|---|
-| 3GPP via ETSI | 3GPP TS 23.501 V18.10.0, Release 18, *System architecture for the 5G System (5GS)* | 5GS architecture and network functions | System and NF architecture. Does not prove an APC implementation. |
-| 3GPP via ETSI | 3GPP TS 23.502 V18.10.0, Release 18, *Procedures for the 5G System (5GS)* | 5GS procedures and interactions | Procedure context for network functions. Procedures are not components. |
-| 3GPP via ETSI | 3GPP TS 23.503 V17.10.0, Release 17, *Policy and charging control framework for the 5G System (5GS)* | Policy and charging control | Policy control responsibilities and rules. Not a payment processing taxonomy. |
-| 3GPP via ETSI | 3GPP TS 23.401 V17.10.0, Release 17, *General Packet Radio Service (GPRS) enhancements for E-UTRAN access* | EPC architecture and procedures | LTE/EPC system boundary and functions. |
+| 3GPP via ETSI | 3GPP TS 23.501 V18.12.0, Release 18, *System architecture for the 5G System (5GS)* | 5GS architecture and network functions | System and NF architecture. Does not prove an APC implementation. |
+| 3GPP via ETSI | 3GPP TS 23.502 V18.11.0, Release 18, *Procedures for the 5G System (5GS)* | 5GS procedures and interactions | Procedure context for network functions. Procedures are not components. |
+| 3GPP via ETSI | 3GPP TS 23.503 V18.11.0, Release 18, *Policy and charging control framework for the 5G System (5GS)* | Policy and charging control | Policy control responsibilities and rules. Not a payment processing taxonomy. |
+| 3GPP via ETSI | 3GPP TS 23.401 V19.6.0, Release 19, *General Packet Radio Service (GPRS) enhancements for E-UTRAN access* | EPC architecture and procedures | LTE/EPC system boundary and functions. |
 | 3GPP via ETSI | 3GPP TS 29.500 V18.10.0, Release 18, *Technical Realization of Service Based Architecture* | NF services and service-based interfaces | Explicitly distinguishes NF services and SBIs from network functions. |
 | ETSI / O-RAN | ETSI TS 104 301 V7.0.0 (2026-10), *O-RAN Near-RT RIC Architecture*, O-RAN.WG3.TS.RICARCH-R004-v07.00 | Near-RT RIC platform, xApps, A1/E2/O1 and procedures | Architecture and interface boundary evidence. |
 | ETSI / O-RAN | ETSI TS 103 982 V14.0.0 (2026-03), O-RAN Architecture Description | O-RAN architecture, including Non-RT RIC as a logical function within SMO, the Non-RT RIC framework and rApps | Architecture and logical-function boundary. Does not establish a deployable APC by itself. |
@@ -112,10 +112,10 @@ The following are the specific publications used in the mapping. Retrieval date 
 
 ### 4.1 Publication URLs
 
-- TS 23.501 V18.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123501/18.10.00_60/ts_123501v181000p.pdf
-- TS 23.502 V18.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123502/18.10.00_60/ts_123502v181000p.pdf
-- TS 23.503 V17.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123503/17.10.00_60/ts_123503v171000p.pdf
-- TS 23.401 V17.10.0: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/17.10.00_60/ts_123401v171000p.pdf
+- TS 23.501 V18.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123501/18.12.00_60/ts_123501v181200p.pdf
+- TS 23.502 V18.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123502/18.11.00_60/ts_123502v181100p.pdf
+- TS 23.503 V17.10.0: https://www.etsi.org/deliver/etsi_ts/123500_123599/123503/18.11.00_60/ts_123503v181100p.pdf
+- TS 23.401 V17.10.0: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/19.6.00_60/ts_123401v196000p.pdf
 - TS 29.500 V18.10.0: https://www.etsi.org/deliver/etsi_ts/129500_129599/129500/18.10.00_60/ts_129500v181000p.pdf
 - O-RAN Near-RT RIC: https://www.etsi.org/deliver/etsi_ts/104300_104399/104301/07.00.00_60/ts_104301v070000p.pdf
 - O-RAN specifications: https://www.o-ran.org/specifications
